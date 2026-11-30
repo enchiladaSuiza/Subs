@@ -655,389 +655,387 @@ Dialogue: 0,1:38:57.68,1:38:57.80,agenda,,0,0,0,,{\c&H8B8B8B&\fs26\frz264\pos(14
 Dialogue: 0,1:38:57.80,1:38:57.93,agenda,,0,0,0,,{\c&H8B8B8B&\fs26\frz264\pos(1470,126)\fax0.15\blur0.9\iclip(m 1429.5 226.5 l 1438.5 222 1446 214.5 1450.5 208.5 1450.5 202.5 1455 190.5 1453.5 184.5 1453.5 175.5 1450.5 171 1447.5 168 1446 163.5 1441.5 159 1338 162)}Para Ritsu-senpai
 Dialogue: 0,1:38:57.93,1:38:58.14,agenda,,0,0,0,,{\c&H8B8B8B&\fs26\frz264\pos(1470,126)\fax0.15\blur0.9}Para Ritsu-senpai
 Dialogue: 0,1:42:21.17,1:42:27.09,tensh,,0,0,0,,{\blur7.5}nee omoide no kakera ni
-Dialogue: 0,1:42:21.17,1:42:27.09,tensh,,0,0,0,,{\blur7.5}Say, if we took pieces of our memories
+Dialogue: 0,1:42:21.17,1:42:27.09,tensh,,0,0,0,,{\blur7.5}Dime, si juntamos las piezas de nuestros recuerdos
 Dialogue: 0,1:42:27.09,1:42:33.31,tensh,,0,0,0,,{\blur7.5}namae wo tsukete hozon suru nara
-Dialogue: 0,1:42:27.09,1:42:33.31,tensh,,0,0,0,,{\blur7.5}Then saved them all in the same folder{cute computer metaphors here}
+Dialogue: 0,1:42:27.09,1:42:33.31,tensh,,0,0,0,,{\blur7.5}Las guardamos en una carpeta y le ponemos un nombre
 Dialogue: 0,1:42:33.31,1:42:37.64,tensh,,0,0,0,,{\blur7.5}takaramono ga pittari da ne
-Dialogue: 0,1:42:33.31,1:42:37.64,tensh,,0,0,0,,{\blur7.5}Wouldn't "treasure" be the perfect name?
+Dialogue: 0,1:42:33.31,1:42:37.64,tensh,,0,0,0,,{\blur7.5}"Tesoro" sería el nombre perfecto, ¿no crees?
 Dialogue: 0,1:42:37.64,1:42:43.57,tensh,,0,0,0,,{\blur7.5}sou kokoro no youryou ga
-Dialogue: 0,1:42:37.64,1:42:43.57,tensh,,0,0,0,,{\blur7.5}Yeah, our hearts will fill up
+Dialogue: 0,1:42:37.64,1:42:43.57,tensh,,0,0,0,,{\blur7.5}Mi corazón alcanza su límite
 Dialogue: 0,1:42:43.57,1:42:47.21,tensh,,0,0,0,,{\blur7.5}ippai ni naru kurai ni
-Dialogue: 0,1:42:43.57,1:42:47.21,tensh,,0,0,0,,{\blur7.5}With the memories of
+Dialogue: 0,1:42:43.57,1:42:47.21,tensh,,0,0,0,,{\blur7.5}Hasta casi desbordar
 Dialogue: 0,1:42:47.21,1:42:52.84,tensh,,0,0,0,,{\blur7.5}sugoshita ne tokimeki iro no mainichi
-Dialogue: 0,1:42:47.21,1:42:52.84,tensh,,0,0,0,,{\blur7.5}Those days colored with excitement
+Dialogue: 0,1:42:47.21,1:42:52.84,tensh,,0,0,0,,{\blur7.5}Pasamos días llenos de emoción
 Dialogue: 0,1:42:52.84,1:42:57.94,tensh,,0,0,0,,{\blur7.5}najinda seifuku to uwabaki
-Dialogue: 0,1:42:52.84,1:42:57.94,tensh,,0,0,0,,{\blur7.5}The familiar uniforms, our school shoes
+Dialogue: 0,1:42:52.84,1:42:57.94,tensh,,0,0,0,,{\blur7.5}El uniforme y los zapatos a los que nos acostumbramos
 Dialogue: 0,1:42:57.94,1:43:02.05,tensh,,0,0,0,,{\blur7.5}howaitoboodo no rakugaki
-Dialogue: 0,1:42:57.94,1:43:02.05,tensh,,0,0,0,,{\blur7.5}And doodles on whiteboards...
+Dialogue: 0,1:42:57.94,1:43:02.05,tensh,,0,0,0,,{\blur7.5}Los dibujos y rayones en el pizarrón
 Dialogue: 0,1:43:02.05,1:43:06.23,tensh,,0,0,0,,{\blur7.5}ashita no iriguchi ni
-Dialogue: 0,1:43:02.05,1:43:06.23,tensh,,0,0,0,,{\blur7.5}I guess we have to leave them all behind
+Dialogue: 0,1:43:02.05,1:43:06.23,tensh,,0,0,0,,{\blur7.5}Estando frente a la puerta del futuro
 Dialogue: 0,1:43:06.23,1:43:10.68,tensh,,0,0,0,,{\blur7.5}oitekanakucha ikenai no ka na
-Dialogue: 0,1:43:06.23,1:43:10.68,tensh,,0,0,0,,{\blur7.5}{\blur7.5}So that we can venture into tomorrow
+Dialogue: 0,1:43:06.23,1:43:10.68,tensh,,0,0,0,,{\blur7.5}{\blur7.5}Me pregunto si tendré que dejarlo todo atrás
 Dialogue: 0,1:43:10.68,1:43:18.38,tensh,,0,0,0,,{\blur7.5}demo ne aeta yo suteki na tenshi ni
-Dialogue: 0,1:43:10.68,1:43:18.38,tensh,,0,0,0,,{\blur7.5}But we did meet a wonderful angel
+Dialogue: 0,1:43:10.68,1:43:18.38,tensh,,0,0,0,,{\blur7.5}Pero, sabes, conocí a un precioso ángel
 Dialogue: 0,1:43:18.38,1:43:22.52,tensh,,0,0,0,,{\blur7.5}sotsugyou wa owari ja nai
-Dialogue: 0,1:43:18.38,1:43:22.52,tensh,,0,0,0,,{\blur7.5}Graduation isn't the end
+Dialogue: 0,1:43:18.38,1:43:22.52,tensh,,0,0,0,,{\blur7.5}La graduación no es el final
 Dialogue: 0,1:43:22.52,1:43:27.11,tensh,,0,0,0,,{\blur7.5}kore kara mo nakama dakara
-Dialogue: 0,1:43:22.52,1:43:27.11,tensh,,0,0,0,,{\blur7.5}We'll remain friends forever
+Dialogue: 0,1:43:22.52,1:43:27.11,tensh,,0,0,0,,{\blur7.5}Seguiremos siendo amigas de ahora en adelante
 Dialogue: 0,1:43:27.11,1:43:30.70,tensh,,0,0,0,,{\blur7.5}issho no shashintachi
-Dialogue: 0,1:43:27.11,1:43:30.70,tensh,,0,0,0,,{\blur7.5}Pictures of us together
+Dialogue: 0,1:43:27.11,1:43:30.70,tensh,,0,0,0,,{\blur7.5}Fotos que nos tomamos juntas
 Dialogue: 0,1:43:30.70,1:43:34.74,tensh,,0,0,0,,{\blur7.5}osoro no kiihorudaa
-Dialogue: 0,1:43:30.70,1:43:34.74,tensh,,0,0,0,,{\blur7.5}Our matching keychains
+Dialogue: 0,1:43:30.70,1:43:34.74,tensh,,0,0,0,,{\blur7.5}Nuestros llaveros que van a juego
 Dialogue: 0,1:43:34.74,1:43:38.87,tensh,,0,0,0,,{\blur7.5}itsu made mo kagayaiteru
-Dialogue: 0,1:43:34.74,1:43:38.87,tensh,,0,0,0,,{\blur7.5}They'll shine on forever
+Dialogue: 0,1:43:34.74,1:43:38.87,tensh,,0,0,0,,{\blur7.5}Brillan y siempre brillarán
 Dialogue: 0,1:43:38.87,1:43:45.38,tensh,,0,0,0,,{\blur7.5}zutto sono egao arigatou
-Dialogue: 0,1:43:38.87,1:43:45.38,tensh,,0,0,0,,{\blur7.5}Thank you for your everlasting smile
+Dialogue: 0,1:43:38.87,1:43:45.38,tensh,,0,0,0,,{\blur7.5}Gracias por todas tus sonrisas
 Dialogue: 2,1:43:40.92,1:43:43.50,nINJA TS,,0,0,0,,{\fnJAMES\c&H2D3D46&\fs48\fay0.24\pos(1224,705)\blur0.9}Azu-nyan <3
 Dialogue: 1,1:43:40.92,1:43:43.50,nINJA TS,,0,0,0,,{\bord4\fnJAMES\1a&HFF&\fs48\fay0.24\pos(1224,705)\3c&H6C919D&}Azu-nyan <3
 Dialogue: 0,1:43:40.92,1:43:43.50,nINJA TS,,0,0,0,,{\bord5\fnJAMES\1a&HFF&\fs48\fay0.24\pos(1224,705)\3c&H6784A4&\2c&H627CA4&\blur0.9}Azu-nyan <3{\3c&H4D70A9&}
 Dialogue: 0,1:43:46.59,1:43:50.80,tensh,,0,0,0,,{\blur7.5}eki no hoomu kawara no michi
-Dialogue: 0,1:43:46.59,1:43:50.80,tensh,,0,0,0,,{\blur7.5}Look beyond the railway platform, the path by the river
+Dialogue: 0,1:43:46.59,1:43:50.80,tensh,,0,0,0,,{\blur7.5}Desde la plataforma de la estación, desde el camino al lado del río
 Dialogue: 0,1:43:50.80,1:43:57.97,tensh,,0,0,0,,{\blur7.5}hanaretetemo onaji sora miagete
-Dialogue: 0,1:43:50.80,1:43:57.97,tensh,,0,0,0,,{\blur7.5}We can look up at the same sky even if we're apart
+Dialogue: 0,1:43:50.80,1:43:57.97,tensh,,0,0,0,,{\blur7.5}Aunque estemos separadas,\Nel cielo sobre nosotras es el mismo
 Dialogue: 0,1:43:57.97,1:44:04.26,tensh,,0,0,0,,{\blur7.5}yunizon de utaou
-Dialogue: 0,1:43:57.97,1:44:04.26,tensh,,0,0,0,,{\blur7.5}And sing in unison!
+Dialogue: 0,1:43:57.97,1:44:04.26,tensh,,0,0,0,,{\blur7.5}Cantemos al unísono
 Dialogue: 0,1:44:07.94,1:44:15.79,tensh,,0,0,0,,{\blur7.5}demo ne aeta yo suteki na tenshi ni
-Dialogue: 0,1:44:07.94,1:44:15.79,tensh,,0,0,0,,{\blur7.5}But we did meet a wonderful angel
+Dialogue: 0,1:44:07.94,1:44:15.79,tensh,,0,0,0,,{\blur7.5}Pero, sabes, conocí a un precioso ángel
 Dialogue: 0,1:44:15.79,1:44:19.91,tensh,,0,0,0,,{\blur7.5}sotsugyou wa owari ja nai
-Dialogue: 0,1:44:15.79,1:44:19.91,tensh,,0,0,0,,{\blur7.5}Graduation isn't the end
+Dialogue: 0,1:44:15.79,1:44:19.91,tensh,,0,0,0,,{\blur7.5}La graduación no es el final
 Dialogue: 0,1:44:19.91,1:44:24.33,tensh,,0,0,0,,{\blur7.5}kore kara mo nakama dakara
-Dialogue: 0,1:44:19.91,1:44:24.33,tensh,,0,0,0,,{\blur7.5}We'll remain friends forever
+Dialogue: 0,1:44:19.91,1:44:24.33,tensh,,0,0,0,,{\blur7.5}Seguiremos siendo amigas de ahora en adelante
 Dialogue: 0,1:44:24.33,1:44:28.03,tensh,,0,0,0,,{\blur7.5}daisuki tte iu nara
-Dialogue: 0,1:44:24.33,1:44:28.03,tensh,,0,0,0,,{\blur7.5}If you say you really love us
+Dialogue: 0,1:44:24.33,1:44:28.03,tensh,,0,0,0,,{\blur7.5}Si me dices que me quieres
 Dialogue: 0,1:44:28.03,1:44:32.05,tensh,,0,0,0,,{\blur7.5}daidaisuki tte kaesu yo
-Dialogue: 0,1:44:28.03,1:44:32.05,tensh,,0,0,0,,{\blur7.5}We'll answer that we really, really love you!
+Dialogue: 0,1:44:28.03,1:44:32.05,tensh,,0,0,0,,{\blur7.5}¡Te diré que yo te quiero mucho más!
 Dialogue: 0,1:44:32.05,1:44:36.31,tensh,,0,0,0,,{\blur7.5}wasuremono mou nai yo ne
-Dialogue: 0,1:44:32.05,1:44:36.31,tensh,,0,0,0,,{\blur7.5}We didn't forget anything, did we?
+Dialogue: 0,1:44:32.05,1:44:36.31,tensh,,0,0,0,,{\blur7.5}Ya no hay nada que olvidar
 Dialogue: 0,1:44:36.31,1:44:42.83,tensh,,0,0,0,,{\blur7.5}zutto eien ni issho da yo
-Dialogue: 0,1:44:36.31,1:44:42.83,tensh,,0,0,0,,{\blur7.5}We'll be together forever and ever
-Dialogue: 0,1:46:19.66,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724}T{\alpha&HFF&}he End
-Dialogue: 0,1:46:20.41,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724)\alpha&HFF&}T{\3a&00&}he {\alpha&HFF&}End
-Dialogue: 0,1:46:21.16,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724)\alpha&HFF&}The {\3a&00&}E{\alpha&HFF&}nd
-Dialogue: 0,1:46:21.91,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724)\alpha&HFF&}The E{\3a&00&}nd
+Dialogue: 0,1:44:36.31,1:44:42.83,tensh,,0,0,0,,{\blur7.5}¡Estaremos juntas hasta la eternidad!
+Dialogue: 0,1:46:20.39,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724}F{\alpha&HFF&}in
+Dialogue: 0,1:46:21.16,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724)\alpha&HFF&}F{\3a&00&}i{\alpha&HFF&}n
+Dialogue: 0,1:46:21.91,1:46:28.04,Sign #4,,0,0,0,,{\pos(960,721.5)\1a&HFF&\bord1.5\3c&HB2B2B2&\blur1.5\fad(400,1724)\alpha&HFF&}Fi{\3a&00&}n
 Dialogue: 2,1:46:49.81,1:46:54.95,Song 9 ro,,0,0,0,,{\k33}ka{\k37}ze {\k30}ni {\k27}no{\k6}t{\k18}te {\k34}na{\k19}ga{\k14}re{\k49}ru {\k34}wa{\k27}ta{\k39}shi{\k31}ta{\k22}chi {\k31}no {\k18}i{\k17}ma {\k28}wa
-Dialogue: 1,1:46:49.81,1:46:54.95,Song 9 en,,0,0,0,,Our days flow by, riding on the wind
+Dialogue: 1,1:46:49.81,1:46:54.95,Song 9 en,,0,0,0,,Dejemos ahora que el viento nos lleve
 Dialogue: 2,1:46:54.95,1:47:00.41,Song 9 ro,,0,0,0,,{\k50}do{\k7}n{\k29}na {\k34}ku{\k32}ni {\k18}do{\k35}n{\k13}na {\k18}se{\k34}ka{\k15}i {\k35}e {\k31}i{\k34}ke{\k27}ru{\k8}n {\k20}da{\k34}ro{\k53}u
-Dialogue: 1,1:46:54.95,1:47:00.41,Song 9 en,,0,0,0,,They can make it to any country; any world
+Dialogue: 1,1:46:54.95,1:47:00.41,Song 9 en,,0,0,0,,¿A qué país, a qué mundo podremos ir?
 Dialogue: 2,1:47:00.41,1:47:05.78,Song 9 ro,,0,0,0,,{\k39}me{\k33}ro{\k36}di {\k32}no {\k19}u{\k32}bu{\k17}go{\k21}e {\k43}ni {\k21}ka{\k13}n{\k20}ki {\k14}shi{\k32}te {\k21}ka{\k15}n{\k16}ki{\k34}wa{\k14}ma{\k18}t{\k47}te
-Dialogue: 1,1:47:00.41,1:47:05.78,Song 9 en,,0,0,0,,We were so thrilled with our first melodies
+Dialogue: 1,1:47:00.41,1:47:05.78,Song 9 en,,0,0,0,,La primera nota de la melodía me conmueve de emoción
 Dialogue: 2,1:47:05.78,1:47:10.67,Song 9 ro,,0,0,0,,{\k36}a{\k34}ke{\k32}te {\k35}wa {\k19}ku{\k32}re{\k17}te{\k14}yu{\k45}ku {\k39}chii{\k34}sa{\k28}na {\k37}ma{\k21}i{\k51}ni{\k16}chi
-Dialogue: 1,1:47:05.78,1:47:10.67,Song 9 en,,0,0,0,,That our delightful days and nights seemed to fly by
+Dialogue: 1,1:47:05.78,1:47:10.67,Song 9 en,,0,0,0,,Abre las puertas a nuestro pequeño día a día
 Dialogue: 2,1:47:10.67,1:47:21.59,Song 9 ro,,0,0,0,,{\k75}u{\k103}so {\k44}na{\k24}n{\k30}te {\k39}tsu{\k32}ke{\k52}na{\k18}i {\k159}yo {\k39}da{\k95}i{\k36}ji {\k33}na {\k32}hi{\k34}to {\k34}no {\k103}ma{\k29}e {\k81}de
-Dialogue: 1,1:47:10.67,1:47:21.59,Song 9 en,,0,0,0,,You can't lie in front of your best friends
+Dialogue: 1,1:47:10.67,1:47:21.59,Song 9 en,,0,0,0,,No puedo mentir frente a las personas que me importan
 Dialogue: 2,1:47:21.59,1:47:26.65,Song 9 ro,,0,0,0,,{\k55}su{\k99}ki {\k34}ni {\k34}bu{\k36}re{\k29}e{\k34}ki {\k91}na{\k9}i {\k41}yo {\k44}ne
-Dialogue: 1,1:47:21.59,1:47:26.65,Song 9 en,,0,0,0,,You can't hit the brakes of love
+Dialogue: 1,1:47:21.59,1:47:26.65,Song 9 en,,0,0,0,,El amor no tiene frenos, ¿o sí?
 Dialogue: 2,1:47:26.65,1:47:32.05,Song 9 ro,,0,0,0,,{\k44}mi{\k39}chi{\k96}na{\k39}ki {\k28}mi{\k37}chi {\k33}de{\k24}mo {\k41}su{\k34}su{\k34}mo{\k32}u {\k59}yo
-Dialogue: 1,1:47:26.65,1:47:32.05,Song 9 en,,0,0,0,,Let's go on even if there's no road
+Dialogue: 1,1:47:26.65,1:47:32.05,Song 9 en,,0,0,0,,Con o sin camino, sigamos adelante
 Dialogue: 2,1:47:32.05,1:47:37.40,Song 9 ro,,0,0,0,,{\k23}i{\k21}s{\k32}sho {\k97}ni {\k38}fu{\k33}mi{\k20}da{\k14}su {\k29}so{\k34}ko {\k35}ga {\k35}mi{\k32}chi {\k33}da {\k59}yo
-Dialogue: 1,1:47:32.05,1:47:37.40,Song 9 en,,0,0,0,,We'll create our own path; wherever we want
+Dialogue: 1,1:47:32.05,1:47:37.40,Song 9 en,,0,0,0,,Donde pisemos juntas, ese será el camino
 Dialogue: 2,1:47:37.40,1:47:43.98,Song 9 ro,,0,0,0,,{\k36}bi{\k21}i{\k18}to {\k62}de {\k55}mu{\k15}ne {\k66}ni {\k51}ki{\k19}za{\k196}mu {\k50}chi{\k18}ka{\k51}i
-Dialogue: 1,1:47:37.40,1:47:43.98,Song 9 en,,0,0,0,,These beats pulsate from a promise we made in our hearts
+Dialogue: 1,1:47:37.40,1:47:43.98,Song 9 en,,0,0,0,,El ritmo es una promesa que se inscribe en mi pecho
 Dialogue: 2,1:47:43.98,1:47:50.32,Song 9 ro,,0,0,0,,{\k59}Yes, {\k19}we {\k68}go! {\k48}Yes, {\k22}we {\k198}fly! {\k48}Yes, {\k19}we {\k153}play!
 Dialogue: 2,1:47:50.32,1:47:54.91,Song 9 ro,,0,0,0,,{\k32}i{\k14}tsu {\k37}ma{\k29}de {\k103}mo {\k27}zu{\k7}t{\k210}to
-Dialogue: 1,1:47:50.32,1:47:54.91,Song 9 en,,0,0,0,,Forever and ever
+Dialogue: 1,1:47:50.32,1:47:54.91,Song 9 en,,0,0,0,,Por siempre y para siempre
 Dialogue: 2,1:47:54.91,1:47:58.61,Song 9 ro,,0,0,0,,{\k54}Yes, {\k32}we {\k18}are {\k35}sin{\k33}ging {\k198}now!
 Dialogue: 1,1:48:36.43,1:48:40.33,Song 10 ro,,0,0,0,,{\t(10,3900,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k48}ki{\k17}mi {\k17}wo {\k17}mi{\k17}te{\k17}ru {\k33}to {\k14}i{\k18}tsu{\k18}mo {\k17}ha{\k16}a{\k16}to {\k16}do{\k19}ki{\k15}do{\k75}ki
-Dialogue: 1,1:48:36.43,1:48:40.33,Song 10 en,,0,0,0,,{\t(10,3900,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}My heart races whenever I look at you
+Dialogue: 1,1:48:36.43,1:48:40.33,Song 10 en,,0,0,0,,{\t(10,3900,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Mi corazón siempre se acelera cuando te veo
 Dialogue: 1,1:48:41.77,1:48:46.27,Song 10 ro,,0,0,0,,{\t(10,4500,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k48}yu{\k18}re{\k16}ru {\k17}o{\k18}mo{\k13}i {\k14}wa {\k16}ma{\k20}shu{\k20}ma{\k15}ro {\k16}mi{\k20}ta{\k14}i {\k16}ni {\k65}fu{\k34}wa{\k17}fu{\k53}wa
-Dialogue: 1,1:48:41.77,1:48:46.27,Song 10 en,,0,0,0,,{\t(10,4500,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}These drifting feelings are fluffy like a marshmallow
+Dialogue: 1,1:48:41.77,1:48:46.27,Song 10 en,,0,0,0,,{\t(10,4500,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Este extraño sentimiento es suave como un malvavisco
 Dialogue: 1,1:48:46.27,1:48:51.31,Song 10 ro,,0,0,0,,{\t(10,5040,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k45}i{\k19}tsu{\k17}mo {\k19}ga{\k31}n{\k36}ba{\k115}ru {\k34}ki{\k16}mi {\k16}no {\k16}yo{\k32}ko{\k34}ga{\k74}o
-Dialogue: 1,1:48:46.27,1:48:51.31,Song 10 en,,0,0,0,,{\t(10,5040,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}It's obvious you're always trying your hardest
+Dialogue: 1,1:48:46.27,1:48:51.31,Song 10 en,,0,0,0,,{\t(10,5040,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Aunque siempre veo cómo te esfuerzas
 Dialogue: 1,1:48:51.31,1:48:56.78,Song 10 ro,,0,0,0,,{\t(10,5470,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k78}zu{\k17}t{\k13}to {\k21}mi{\k31}te{\k20}te {\k81}mo {\k33}ki{\k33}zu{\k34}ka{\k39}na{\k28}i {\k18}yo {\k101}ne
-Dialogue: 1,1:48:51.31,1:48:56.78,Song 10 en,,0,0,0,,{\t(10,5470,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}You don't even notice I'm watching you from the side
+Dialogue: 1,1:48:51.31,1:48:56.78,Song 10 en,,0,0,0,,{\t(10,5470,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}No te das cuenta aun si estoy a tu lado
 Dialogue: 1,1:48:56.78,1:48:59.44,Song 10 ro,,0,0,0,,{\t(10,2600,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k63}yu{\k17}me {\k13}no {\k17}na{\k37}ka {\k33}na{\k86}ra
-Dialogue: 1,1:48:56.78,1:48:59.44,Song 10 en,,0,0,0,,{\t(10,2600,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Only in my dreams
+Dialogue: 1,1:48:56.78,1:48:59.44,Song 10 en,,0,0,0,,{\t(10,2600,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Solo en mis sueños
 Dialogue: 1,1:48:59.44,1:49:07.65,Song 10 ro,,0,0,0,,{\t(10,8210,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k62}fu{\k20}ta{\k16}ri {\k14}no {\k135}kyo{\k95}ri {\k33}chi{\k39}ji{\k16}me{\k48}ra{\k35}re{\k50}ru {\k50}no {\k32}ni {\k176}na
-Dialogue: 1,1:48:59.44,1:49:07.65,Song 10 en,,0,0,0,,{\t(10,8210,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Could I bridge the distance between us
+Dialogue: 1,1:48:59.44,1:49:07.65,Song 10 en,,0,0,0,,{\t(10,8210,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Puedo acortar la distancia entre tú y yo
 Dialogue: 1,1:49:07.65,1:49:10.72,Song 10 ro,,0,0,0,,{\t(10,3070,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k60}a{\k32}a {\k34}ka{\k17}mi{\k46}sa{\k23}ma {\k14}o{\k34}ne{\k20}ga{\k27}i
-Dialogue: 1,1:49:07.65,1:49:10.72,Song 10 en,,0,0,0,,{\t(10,3070,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Hear me, O God
+Dialogue: 1,1:49:07.65,1:49:10.72,Song 10 en,,0,0,0,,{\t(10,3070,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Ah, Dios, por favor
 Dialogue: 1,1:49:10.72,1:49:18.35,Song 10 ro,,0,0,0,,{\t(10,7630,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k35}fu{\k19}ta{\k50}ri {\k49}da{\k34}ke {\k64}no {\k35}d{\k34}re{\k66}a{\k66}m {\k38}t{\k27}i{\k36}me {\k31}ku{\k98}da{\k37}sa{\k44}i
-Dialogue: 1,1:49:10.72,1:49:18.35,Song 10 en,,0,0,0,,{\t(10,7630,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Please give some dream time for just the two of us!
+Dialogue: 1,1:49:10.72,1:49:18.35,Song 10 en,,0,0,0,,{\t(10,7630,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}¡Haz realidad este {\i1}dream time{\i0}!
 Dialogue: 1,1:49:18.35,1:49:28.04,Song 10 ro,,0,0,0,,{\t(10,9690,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k55}o{\k34}ki{\k33}ni{\k20}i{\k47}ri {\k19}no {\k14}u{\k32}sa{\k23}cha{\k42}n {\k18}da{\k20}i{\k196}te {\k37}ko{\k30}n'{\k66}ya {\k66}mo {\k51}o{\k52}ya{\k33}su{\k81}mi
-Dialogue: 1,1:49:18.35,1:49:28.04,Song 10 en,,0,0,0,,{\t(10,9690,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Cuddling my favorite bunny doll, it's time to say good night again
+Dialogue: 1,1:49:18.35,1:49:28.04,Song 10 en,,0,0,0,,{\t(10,9690,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Abrazando mi peluche favorito, te deseo buenas noches
 Dialogue: 1,1:49:28.96,1:49:30.46,Song 10 ro,,0,0,0,,{\t(10,1500,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k29}fu{\k28}wa{\k5}fu{\k28}wa {\k34}ta{\k16}i{\k10}mu
-Dialogue: 1,1:49:28.96,1:49:37.26,Song 10 en,,0,0,0,,{\t(10,8300,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Fluffy time
+Dialogue: 1,1:49:28.96,1:49:37.26,Song 10 en,,0,0,0,,{\t(10,8300,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}Hora suavecita
 Dialogue: 1,1:49:30.46,1:49:31.75,Song 10 ro,,0,0,0,,{\t(10,1290,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k13}fu{\k28}wa{\k7}fu{\k30}wa {\k31}ta{\k7}i{\k12}mu
 Dialogue: 1,1:49:31.75,1:49:33.02,Song 10 ro,,0,0,0,,{\t(10,1270,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k13}fu{\k28}wa{\k7}fu{\k30}wa {\k31}ta{\k7}i{\k12}mu
 Dialogue: 1,1:49:33.02,1:49:34.46,Song 10 ro,,0,0,0,,{\t(10,1440,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k13}fu{\k28}wa{\k7}fu{\k30}wa {\k31}ta{\k7}i{\k12}mu
 Dialogue: 1,1:49:34.46,1:49:35.74,Song 10 ro,,0,0,0,,{\t(10,1280,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k13}fu{\k28}wa{\k7}fu{\k30}wa {\k31}ta{\k7}i{\k12}mu
 Dialogue: 1,1:49:35.74,1:49:37.26,Song 10 ro,,0,0,0,,{\t(10,1520,\c&HB3B3ED&\2c&H4546BA&\3c&H070766&)}{\k13}fu{\k28}wa{\k7}fu{\k30}wa {\k31}ta{\k7}i{\k12}mu
-Dialogue: 10,0:01:23.84,0:01:24.62,Default,,0,0,0,,Morning already?!
-Dialogue: 10,0:02:02.14,0:02:03.78,Default,,0,0,0,,I'm going to the club room.
-Dialogue: 10,0:02:04.24,0:02:05.26,Default,,0,0,0,,See ya!
-Dialogue: 10,0:02:05.26,0:02:05.79,Default,,0,0,0,,Bye!
-Dialogue: 10,0:02:32.46,0:02:33.69,Default,,0,0,0,,Sky high!
-Dialogue: 10,0:02:37.44,0:02:38.28,Default,,0,0,0,,No!
-Dialogue: 10,0:02:40.08,0:02:42.45,Default,,0,0,0,,Afterschool Tea Time...
-Dialogue: 10,0:02:43.78,0:02:45.49,Default,,0,0,0,,can't play this kind of music!
-Dialogue: 10,0:02:46.79,0:02:50.36,Default,,0,0,0,,I really want to keep playing this genre.
-Dialogue: 10,0:02:50.96,0:02:51.62,Default,,0,0,0,,What?
-Dialogue: 10,0:02:52.54,0:02:53.32,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:53.32,0:02:53.88,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:53.88,0:02:54.39,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:54.39,0:02:54.87,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:54.87,0:02:55.37,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:55.37,0:02:55.84,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:55.84,0:02:56.42,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:56.05,0:02:56.63,Default,,0,0,0,,{\an8}Stop...
-Dialogue: 10,0:02:56.42,0:02:57.00,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:57.00,0:02:57.88,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:57.00,0:02:57.88,Default,,0,0,0,,{\an8}Both of you!
-Dialogue: 10,0:02:57.88,0:02:58.74,Default,,0,0,0,,You can't do it!
-Dialogue: 10,0:02:58.74,0:02:59.84,Default,,0,0,0,,Um...
-Dialogue: 10,0:02:59.84,0:03:00.61,Default,,0,0,0,,Uh...
-Dialogue: 10,0:03:00.61,0:03:02.14,Default,,0,0,0,,What's going on here?
-Dialogue: 10,0:03:04.29,0:03:06.17,Default,,0,0,0,,Our light music club...
-Dialogue: 10,0:03:06.17,0:03:07.52,Default,,0,0,0,,might have to disband.
-Dialogue: 10,0:03:07.52,0:03:08.78,Default,,0,0,0,,Disband?!
-Dialogue: 10,0:03:08.78,0:03:10.58,Default,,0,0,0,,Why now?
-Dialogue: 10,0:03:10.58,0:03:13.90,Default,,0,0,0,,Everyone has different goals now.
-Dialogue: 10,0:03:14.45,0:03:16.54,Default,,0,0,0,,It's what people call "a conflict in musical taste,"
+Dialogue: 10,0:01:23.84,0:01:24.62,Default,,0,0,0,,¿¡Ya es de día!?
+Dialogue: 10,0:02:02.14,0:02:03.78,Default,,0,0,0,,Bueno, voy al club.
+Dialogue: 10,0:02:04.24,0:02:05.26,Default,,0,0,0,,¡Con cuidado!
+Dialogue: 10,0:02:05.26,0:02:05.79,Default,,0,0,0,,¡Adiosito!
+Dialogue: 10,0:02:32.46,0:02:33.69,Default,,0,0,0,,¡{\i1}Sky high{\i0}!
+Dialogue: 10,0:02:37.44,0:02:38.28,Default,,0,0,0,,¡No!
+Dialogue: 10,0:02:40.08,0:02:42.45,Default,,0,0,0,,Lo que Houkago Tea Time aspira a ser...
+Dialogue: 10,0:02:43.78,0:02:45.49,Default,,0,0,0,,¡No es esta clase de música!
+Dialogue: 10,0:02:46.79,0:02:50.36,Default,,0,0,0,,Pero... yo quiero seguir este camino.
+Dialogue: 10,0:02:50.96,0:02:51.62,Default,,0,0,0,,¿Qué?
+Dialogue: 10,0:02:52.54,0:02:53.32,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:53.32,0:02:53.88,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:53.88,0:02:54.39,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:54.39,0:02:54.87,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:54.87,0:02:55.37,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:55.37,0:02:55.84,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:55.84,0:02:56.42,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:56.05,0:02:56.63,Default,,0,0,0,,{\an8}Deténganse...
+Dialogue: 10,0:02:56.42,0:02:57.00,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:57.00,0:02:57.88,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:57.00,0:02:57.88,Default,,0,0,0,,{\an8}¡Ustedes dos!
+Dialogue: 10,0:02:57.88,0:02:58.74,Default,,0,0,0,,¡Yui necia!
+Dialogue: 10,0:02:58.74,0:02:59.84,Default,,0,0,0,,Este...
+Dialogue: 10,0:02:59.84,0:03:00.61,Default,,0,0,0,,Eh...
+Dialogue: 10,0:03:00.61,0:03:02.14,Default,,0,0,0,,¿Qué está pasando?
+Dialogue: 10,0:03:04.29,0:03:06.17,Default,,0,0,0,,El club de música ligera...
+Dialogue: 10,0:03:06.17,0:03:07.52,Default,,0,0,0,,podría tener que separarse...
+Dialogue: 10,0:03:07.52,0:03:08.78,Default,,0,0,0,,¿¡Separarse!?
+Dialogue: 10,0:03:08.78,0:03:10.58,Default,,0,0,0,,¿Por qué ahora?
+Dialogue: 10,0:03:10.58,0:03:13.90,Default,,0,0,0,,Los objetivos de cada una han cambiado.
+Dialogue: 10,0:03:14.45,0:03:16.54,Default,,0,0,0,,Es a lo que llaman "diferencias creativas."
 Dialogue: 10,0:03:16.54,0:03:17.53,Default,,0,0,0,,Azu-nyan.
-Dialogue: 10,0:03:17.53,0:03:19.34,Default,,0,0,0,,As if you could call it that!
-Dialogue: 10,0:03:19.34,0:03:23.61,Default,,0,0,0,,I don't need to hear a plebeian like you talking about taste.
-Dialogue: 10,0:03:23.61,0:03:26.78,Default,,0,0,0,,You tripped and showed your panties to everyone!
-Dialogue: 10,0:03:26.78,0:03:27.65,Default,,0,0,0,,Tha{\fscx200}-
-Dialogue: 10,0:03:27.65,0:03:28.44,Default,,0,0,0,,That doesn't matter!
-Dialogue: 10,0:03:28.44,0:03:29.41,Default,,0,0,0,,Um...
-Dialogue: 10,0:03:29.41,0:03:31.71,Default,,0,0,0,,Weren't you talking about taste in music?
-Dialogue: 10,0:03:32.28,0:03:34.16,Default,,0,0,0,,What do you think, Azusa-chan?
-Dialogue: 10,0:03:34.16,0:03:35.32,Default,,0,0,0,,O-Oh!
-Dialogue: 10,0:03:35.32,0:03:39.78,Default,,0,0,0,,I think Afterschool Tea Time should do cheerful and upbeat{\fscx200}-
-Dialogue: 10,0:03:39.78,0:03:40.63,Default,,0,0,0,,I think...
-Dialogue: 10,0:03:41.76,0:03:43.74,Default,,0,0,0,,I've had enough...
-Dialogue: 10,0:03:45.01,0:03:45.80,Default,,0,0,0,,of this light, girly music!
-Dialogue: 10,0:03:46.09,0:03:47.30,Default,,0,0,0,,You can't even say that!
-Dialogue: 10,0:03:47.30,0:03:51.97,Default,,0,0,0,,I thought you were one card short of a deck when you walked into this room and asked,{I thought the cards were stacked against me- would also work. Needs to be a card reference.}
-Dialogue: 10,0:03:51.97,0:03:53.80,Default,,0,0,0,,"Does the light music club play light music?"
-Dialogue: 10,0:03:53.80,0:03:54.37,Default,,0,0,0,,Cards...?
-Dialogue: 10,0:03:54.37,0:03:58.42,Default,,0,0,0,,{\i1}You{\i0} said I could just come in and laze around!
-Dialogue: 10,0:03:58.42,0:04:00.07,Default,,0,0,0,,Why don't we play cards?
-Dialogue: 10,0:04:00.07,0:04:01.83,Default,,0,0,0,,Are you stupid, Azusa?!
-Dialogue: 10,0:04:01.83,0:04:05.34,Default,,0,0,0,,We're talking about the very future of our light music club!
+Dialogue: 10,0:03:17.53,0:03:19.34,Default,,0,0,0,,¡Qué vas a saber tú sobre música!
+Dialogue: 10,0:03:19.34,0:03:23.61,Default,,0,0,0,,Alguien que olvida un acorde para aprender otro no debería estar hablando.
+Dialogue: 10,0:03:23.61,0:03:26.78,Default,,0,0,0,,¿Quién fue la que se tropezó y le mostró sus calzones a todo el mundo?
+Dialogue: 10,0:03:26.78,0:03:27.65,Default,,0,0,0,,E{\fscx200}-
+Dialogue: 10,0:03:27.65,0:03:28.44,Default,,0,0,0,,¡Eso no tiene nada que ver!
+Dialogue: 10,0:03:28.44,0:03:29.41,Default,,0,0,0,,Em...
+Dialogue: 10,0:03:29.41,0:03:31.71,Default,,0,0,0,,¿Hablábamos de gustos musicales...?
+Dialogue: 10,0:03:32.28,0:03:34.16,Default,,0,0,0,,Azusa-chan, ¿tú que opinas?
+Dialogue: 10,0:03:34.16,0:03:35.32,Default,,0,0,0,,¡Pues...!
+Dialogue: 10,0:03:35.32,0:03:39.78,Default,,0,0,0,,Después de todo, creo que la música linda y alegre de Houkago Tea Time es{\fscx200}-
+Dialogue: 10,0:03:39.78,0:03:40.63,Default,,0,0,0,,Siendo honesta...
+Dialogue: 10,0:03:41.76,0:03:43.74,Default,,0,0,0,,La música linda y alegre...
+Dialogue: 10,0:03:45.01,0:03:45.80,Default,,0,0,0,,me tiene aburrida.
+Dialogue: 10,0:03:46.09,0:03:47.30,Default,,0,0,0,,¡Mira quién lo dice!
+Dialogue: 10,0:03:47.30,0:03:51.97,Default,,0,0,0,,¡Tú fuiste la que entró a este club diciendo:\N"la música ligera es música que se toma a la ligera"!
+Dialogue: 10,0:03:51.97,0:03:53.80,Default,,0,0,0,,¿¡Acaso creíste que esto era un juego!?
+Dialogue: 10,0:03:53.80,0:03:54.37,Default,,0,0,0,,¿Juego...?
+Dialogue: 10,0:03:54.37,0:03:58.42,Default,,0,0,0,,¡Tú fuiste la que me suplicó que entrara aunque me la pasara echando flojera!
+Dialogue: 10,0:03:58.42,0:04:00.07,Default,,0,0,0,,Este, ¿quieren jugar cartas?
+Dialogue: 10,0:04:00.07,0:04:01.83,Default,,0,0,0,,¡No seas tonta, Azusa!
+Dialogue: 10,0:04:01.83,0:04:05.34,Default,,0,0,0,,¡Estamos hablando de una situación de vida o muerte para el club!
 Dialogue: 10,0:04:05.34,0:04:05.95,Default,,0,0,0,,Azu-nyan...
-Dialogue: 10,0:04:06.30,0:04:06.70,Default,,0,0,0,,Yes?!
-Dialogue: 10,0:04:07.48,0:04:08.44,Default,,0,0,0,,We'll do it...
-Dialogue: 10,0:04:08.44,0:04:09.51,Default,,0,0,0,,later.
-Dialogue: 10,0:04:09.51,0:04:10.08,Default,,0,0,0,,Yeah.
-Dialogue: 10,0:04:10.50,0:04:11.66,Default,,0,0,0,,My God!
-Dialogue: 10,0:04:11.66,0:04:12.78,Default,,0,0,0,,You joined the club,
-Dialogue: 10,0:04:12.78,0:04:13.76,Default,,0,0,0,,and you couldn't play guitar,
-Dialogue: 10,0:04:13.76,0:04:15.08,Default,,0,0,0,,you couldn't even play harmonica...
-Dialogue: 10,0:04:15.08,0:04:15.78,Default,,0,0,0,,I can!
-Dialogue: 10,0:04:15.78,0:04:17.68,Default,,0,0,0,,I can pway hahmonica!
-Dialogue: 10,0:04:17.68,0:04:18.61,Default,,0,0,0,,Oh, really?
-Dialogue: 10,0:04:18.61,0:04:19.66,Default,,0,0,0,,Show me!
-Dialogue: 10,0:04:19.66,0:04:21.33,Default,,0,0,0,,I'm sorry, I lied.
-Dialogue: 10,0:04:21.33,0:04:23.01,Default,,0,0,0,,You're going loony!
+Dialogue: 10,0:04:06.30,0:04:06.70,Default,,0,0,0,,¿¡Sí!?
+Dialogue: 10,0:04:07.48,0:04:08.44,Default,,0,0,0,,Jugaremos...
+Dialogue: 10,0:04:08.44,0:04:09.51,Default,,0,0,0,,después.
+Dialogue: 10,0:04:09.51,0:04:10.08,Default,,0,0,0,,Sí.
+Dialogue: 10,0:04:10.50,0:04:11.66,Default,,0,0,0,,¡Qué voy a hacer contigo!
+Dialogue: 10,0:04:11.66,0:04:12.78,Default,,0,0,0,,Te uniste a un club de música
+Dialogue: 10,0:04:12.78,0:04:13.76,Default,,0,0,0,,sin siquiera saber tocar la guitarra,
+Dialogue: 10,0:04:13.76,0:04:15.08,Default,,0,0,0,,¡o sin siquiera saber tocar la armónica!
+Dialogue: 10,0:04:15.08,0:04:15.78,Default,,0,0,0,,¡Sí sé!
+Dialogue: 10,0:04:15.78,0:04:17.68,Default,,0,0,0,,¡Sí sé tocar la armónica!
+Dialogue: 10,0:04:17.68,0:04:18.61,Default,,0,0,0,,¿Ah, sí?
+Dialogue: 10,0:04:18.61,0:04:19.66,Default,,0,0,0,,¡Entonces toca!
+Dialogue: 10,0:04:19.66,0:04:21.33,Default,,0,0,0,,Lo siento, no sé cómo.
+Dialogue: 10,0:04:21.33,0:04:23.01,Default,,0,0,0,,¡Parecen show de comedia!{ -es: difícil de traducir, en inglés les quedó muy chido Loony }
 Dialogue: 10,0:04:23.68,0:04:24.59,Default,,0,0,0,,Mugi-chan...
 Dialogue: 10,0:04:24.59,0:04:25.75,Default,,0,0,0,,Mugi...
-Dialogue: 10,0:04:27.51,0:04:32.07,Default,,0,0,0,,This is all because you bring snacks, you know!
-Dialogue: 10,0:04:32.07,0:04:33.97,Default,,0,0,0,,{\i1}You're{\i0} the one eating all the time!
-Dialogue: 10,0:04:33.97,0:04:36.07,Default,,0,0,0,,I only do that because she brings yummy snacks!
-Dialogue: 10,0:04:36.07,0:04:37.81,Default,,0,0,0,,Oh, I'm {\i1}so{\i0} sorry.
-Dialogue: 10,0:04:37.81,0:04:38.90,Default,,0,0,0,,What'd you just say?
-Dialogue: 10,0:04:38.90,0:04:40.47,Default,,0,0,0,,Tell her a thing or two, Mio-chan!
-Dialogue: 10,0:04:40.47,0:04:41.29,Default,,0,0,0,,Huh?
-Dialogue: 10,0:04:41.29,0:04:42.05,Default,,0,0,0,,It's Ritsu's fault!
-Dialogue: 10,0:04:42.05,0:04:42.89,Default,,0,0,0,,That's right!
-Dialogue: 10,0:04:42.89,0:04:44.15,Default,,0,0,0,,You suck!
-Dialogue: 10,0:04:44.15,0:04:45.32,Default,,0,0,0,,Oh yeah, punk?!
-Dialogue: 10,0:04:48.62,0:04:50.22,Default,,0,0,0,,Isn't this the song that you were...
-Dialogue: 10,0:05:03.57,0:05:05.22,Default,,0,0,0,,What the heck are you doing...?
-Dialogue: 10,0:05:05.72,0:05:06.85,Default,,0,0,0,,You figured it out?
-Dialogue: 10,0:05:07.45,0:05:09.14,Default,,0,0,0,,We were pretending to be Death Devil.
-Dialogue: 10,0:05:09.14,0:05:11.10,Default,,0,0,0,,It was so fun!
-Dialogue: 10,0:05:11.69,0:05:15.42,Default,,0,0,0,,Can we stop doing these weird acts during rehearsals?
-Dialogue: 10,0:05:15.42,0:05:17.77,Default,,0,0,0,,But you were totally into it!
-Dialogue: 10,0:05:18.35,0:05:19.83,Default,,0,0,0,,It was an act?
-Dialogue: 10,0:05:20.70,0:05:21.90,Default,,0,0,0,,Yeah.
-Dialogue: 10,0:05:22.32,0:05:24.06,Default,,0,0,0,,Doesn't a conflict in the band...
-Dialogue: 10,0:05:24.06,0:05:26.63,Default,,0,0,0,,seem really interesting?
-Dialogue: 10,0:05:26.63,0:05:28.69,Default,,0,0,0,,It's bound to happen in a band.
-Dialogue: 10,0:05:29.16,0:05:30.40,Default,,1000,0,0,,Right?
-Dialogue: 10,0:05:29.16,0:05:30.40,Default,,0,1000,0,,Right?
-Dialogue: 10,0:05:29.16,0:05:31.87,Default,,0,0,0,,I'm not surprised at all.
-Dialogue: 10,0:05:32.16,0:05:34.37,Default,,0,0,0,,Now that we have you here...
-Dialogue: 10,0:05:34.37,0:05:35.83,Default,,0,0,0,,One second, please.
-Dialogue: 10,0:05:38.40,0:05:39.78,Default,,0,0,0,,Let's have a snack!
-Dialogue: 10,0:05:39.78,0:05:40.33,Default,,0,0,0,,Huh?
-Dialogue: 10,0:05:40.96,0:05:41.70,Default,,0,0,0,,What?!
-Dialogue: 10,0:07:26.86,0:07:28.96,Default,,0,0,0,,Let's reflect on our performance just now.
-Dialogue: 10,0:07:28.96,0:07:33.41,Default,,0,0,0,,I thought Azu-nyan would be a bit more surprised.
-Dialogue: 10,0:07:33.74,0:07:36.16,Default,,0,0,0,,This isn't a reflection on your playing, is it?
-Dialogue: 10,0:07:36.60,0:07:39.29,Default,,0,0,0,,Oh, I already fed Ton-chan.
-Dialogue: 10,0:07:40.90,0:07:42.12,Default,,0,0,0,,Thank you.
-Dialogue: 10,0:07:42.12,0:07:44.76,Default,,0,0,0,,Everyone was mediocre.
-Dialogue: 10,0:07:44.76,0:07:47.96,Default,,0,0,0,,I don't think you should've said "you're going loony."
-Dialogue: 10,0:07:51.01,0:07:51.63,Default,,0,0,0,,Sorry.
-Dialogue: 10,0:07:51.63,0:07:53.26,Default,,0,0,0,,Don't tell {\i1}us{\i0} that.
-Dialogue: 10,0:07:53.81,0:07:58.61,Default,,0,0,0,,I never thought this club could become so unenthusiastic.
-Dialogue: 10,0:07:58.61,0:08:00.71,Default,,0,0,0,,Oh, and {\i1}you're{\i0} the image of perfection.
-Dialogue: 10,0:08:00.71,0:08:02.10,Default,,0,0,0,,If you hadn't joined...
-Dialogue: 10,0:08:02.54,0:08:06.06,Default,,0,0,0,,you might have never had the chance to drink that tea.
-Dialogue: 10,0:08:07.37,0:08:09.59,Default,,0,0,0,,That's the Kotobuki family's prized tea!
-Dialogue: 10,0:08:10.02,0:08:11.83,Default,,0,0,0,,I'm sorry. It's very good.
-Dialogue: 10,0:08:11.83,0:08:14.07,Default,,0,0,0,,You brought {\i1}Baumkuchen{\i0}?{cake made of concentric circular layers of sponge}
-Dialogue: 10,0:08:14.58,0:08:16.64,Default,,0,0,0,,Let's peel each layer off!
-Dialogue: 10,0:08:16.64,0:08:17.50,Default,,0,0,0,,Stop!
-Dialogue: 10,0:08:17.50,0:08:18.55,Default,,0,0,0,,That sounds painful...
-Dialogue: 10,0:08:18.55,0:08:20.58,Default,,0,0,0,,Hurry up, Mugi!
-Dialogue: 10,0:08:20.58,0:08:22.41,Default,,0,0,0,,It's so hard to open...
-Dialogue: 10,0:08:22.41,0:08:25.78,Default,,0,0,0,,{\i1}We've been eating snacks,{\i0}
-Dialogue: 10,0:08:25.78,0:08:26.87,Default,,0,0,0,,{\i1}drinking tea,{\i0}
-Dialogue: 10,0:08:26.87,0:08:28.86,Default,,0,0,0,,{\i1}and rehearsing together for three years...{\i0}
-Dialogue: 10,0:08:30.88,0:08:33.37,Default,,0,0,0,,...all we have left to do is graduate!
-Dialogue: 10,0:08:33.82,0:08:35.35,Default,,0,0,0,,Sure, but...
-Dialogue: 10,0:08:35.35,0:08:37.89,Default,,0,0,0,,do you really want to sit around doing nothing?
-Dialogue: 10,0:08:37.89,0:08:40.53,Default,,0,0,0,,I've already been accepted into college, though!
-Dialogue: 10,0:08:40.53,0:08:42.05,Default,,0,0,0,,Right, Ricchan?
-Dialogue: 10,0:08:42.05,0:08:43.68,Default,,0,0,0,,It's hard to believe.
-Dialogue: 10,0:08:43.68,0:08:46.21,Default,,0,0,0,,Well, Mugi-senpai and Mio-senpai don't surprise me.
-Dialogue: 10,0:08:46.21,0:08:46.56,Default,,0,0,0,,Wha{\fscx200}-
-Dialogue: 10,0:08:47.17,0:08:50.25,Default,,0,0,0,,Mugi-senpai, I have some scissors.{something came before senpai. check please}
-Dialogue: 10,0:08:47.17,0:08:49.43,Default,,0,0,0,,{\an8}What'd that kid just say?!
+Dialogue: 10,0:04:27.51,0:04:32.07,Default,,0,0,0,,¡Nada de esto estaría pasando si en un principio no hubieras traído dulces!
+Dialogue: 10,0:04:32.07,0:04:33.97,Default,,0,0,0,,¡Pero si quien más se la pasa comiendo eres tú!
+Dialogue: 10,0:04:33.97,0:04:36.07,Default,,0,0,0,,¡Es su culpa por traer dulces tan ricos!
+Dialogue: 10,0:04:36.07,0:04:37.81,Default,,0,0,0,,¡Qué mal que tengas un paladar tan exquisito!
+Dialogue: 10,0:04:37.81,0:04:38.90,Default,,0,0,0,,¿Qué dijiste?
+Dialogue: 10,0:04:38.90,0:04:40.47,Default,,0,0,0,,¡Mio-chan, dile algo!
+Dialogue: 10,0:04:40.47,0:04:41.29,Default,,0,0,0,,¿Eh?
+Dialogue: 10,0:04:41.29,0:04:42.05,Default,,0,0,0,,¡Es culpa de Ritsu!
+Dialogue: 10,0:04:42.05,0:04:42.89,Default,,0,0,0,,¡Así es!
+Dialogue: 10,0:04:42.89,0:04:44.15,Default,,0,0,0,,¡Ritsu necia!
+Dialogue: 10,0:04:44.15,0:04:45.32,Default,,0,0,0,,¿¡Quieres pelea, enana!?
+Dialogue: 10,0:04:48.62,0:04:50.22,Default,,0,0,0,,¿No es esta la canción de antes...?
+Dialogue: 10,0:05:03.57,0:05:05.22,Default,,0,0,0,,¿Qué están haciendo...?
+Dialogue: 10,0:05:05.72,0:05:06.85,Default,,0,0,0,,¿Nos descubriste?
+Dialogue: 10,0:05:07.45,0:05:09.14,Default,,0,0,0,,Estábamos imitando a Death Devil.
+Dialogue: 10,0:05:09.14,0:05:11.10,Default,,0,0,0,,¡Fue muy divertido!
+Dialogue: 10,0:05:11.69,0:05:15.42,Default,,0,0,0,,¿Podríamos dejar de insertar actos ridículos en los ensayos?
+Dialogue: 10,0:05:15.42,0:05:17.77,Default,,0,0,0,,¡Pero estabas completamente dentro del papel!
+Dialogue: 10,0:05:18.35,0:05:19.83,Default,,0,0,0,,¿Fue un acto?
+Dialogue: 10,0:05:20.70,0:05:21.90,Default,,0,0,0,,Así es.
+Dialogue: 10,0:05:22.32,0:05:24.06,Default,,0,0,0,,¡Quería intentarlo al menos una vez!
+Dialogue: 10,0:05:24.06,0:05:26.63,Default,,0,0,0,,¡Un conflicto de diferencias creativas!
+Dialogue: 10,0:05:26.63,0:05:28.69,Default,,0,0,0,,Todas las bandas buenas los tienen.
+Dialogue: 10,0:05:29.16,0:05:30.40,notes,,1000,0,0,,¡Cierto!
+Dialogue: 10,0:05:29.16,0:05:31.87,Default,,0,0,0,,Eso me supuse.
+Dialogue: 10,0:05:32.16,0:05:34.37,Default,,0,0,0,,Bueno, ya que estás aquí, Azusa...
+Dialogue: 10,0:05:34.37,0:05:35.83,Default,,0,0,0,,Ah, un segundo, por favor.
+Dialogue: 10,0:05:38.40,0:05:39.78,Default,,0,0,0,,¡Hora del té!
+Dialogue: 10,0:05:39.78,0:05:40.33,Default,,0,0,0,,¿Eh?
+Dialogue: 10,0:05:40.96,0:05:41.70,Default,,0,0,0,,¿¡Eh!?
+Dialogue: 10,0:07:26.86,0:07:28.96,Default,,0,0,0,,Reflexionemos sobre nuestro acto de antes.
+Dialogue: 10,0:07:28.96,0:07:33.41,Default,,0,0,0,,Pensé que Azu-nyan se iba a sorprender un poco más.
+Dialogue: 10,0:07:33.74,0:07:36.16,Default,,0,0,0,,¿No reflexionarán sobre el ensayo, más bien?
+Dialogue: 10,0:07:36.60,0:07:39.29,Default,,0,0,0,,Ah, ya le di de comer a Ton-chan.
+Dialogue: 10,0:07:40.90,0:07:42.12,Default,,0,0,0,,Muchas gracias.
+Dialogue: 10,0:07:42.12,0:07:44.76,Default,,0,0,0,,No fue la mejor actuación.
+Dialogue: 10,0:07:44.76,0:07:47.96,Default,,0,0,0,,Creo que tu "parecen show de comedia" nos delató un poco.
+Dialogue: 10,0:07:51.01,0:07:51.63,Default,,0,0,0,,¡No hay problema!
+Dialogue: 10,0:07:51.63,0:07:53.26,Default,,0,0,0,,Eso no te lo dices a ti misma.
+Dialogue: 10,0:07:53.81,0:07:58.61,Default,,0,0,0,,No puedo creer que me uní a este club pensando que se tomarían las cosas en serio.
+Dialogue: 10,0:07:58.61,0:08:00.71,Default,,0,0,0,,Vamos, no somos {\i1}tan{\i0} holgazanas.
+Dialogue: 10,0:08:00.71,0:08:02.10,Default,,0,0,0,,¡Ese té negro!
+Dialogue: 10,0:08:02.54,0:08:06.06,Default,,0,0,0,,No podrías estar tomándolo si no te hubieras unido al club.
+Dialogue: 10,0:08:07.37,0:08:09.59,Default,,0,0,0,,¡Ese té es el orgullo de la familia Kotobuki!
+Dialogue: 10,0:08:10.02,0:08:11.83,Default,,0,0,0,,Lo siento. Está rico.
+Dialogue: 10,0:08:11.83,0:08:14.07,Default,,0,0,0,,¡Mugi, trajiste pastel de árbol!
+Dialogue: 10,0:08:14.58,0:08:16.64,Default,,0,0,0,,¡Comámoslo capa por capa!
+Dialogue: 10,0:08:16.64,0:08:17.50,Default,,0,0,0,,¡No lo hagas!
+Dialogue: 10,0:08:17.50,0:08:18.55,Default,,0,0,0,,Eso suena atroz...
+Dialogue: 10,0:08:18.55,0:08:20.58,Default,,0,0,0,,¡Mugi, ábrelo, rápido!
+Dialogue: 10,0:08:20.58,0:08:22.41,Default,,0,0,0,,Está muy duro...
+Dialogue: 10,0:08:22.41,0:08:25.78,Default,,0,0,0,,{\i1}Por tres años, aquí hemos estado comiendo dulces,{\i0}
+Dialogue: 10,0:08:25.78,0:08:26.87,Default,,0,0,0,,{\i1}tomando té,{\i0}
+Dialogue: 10,0:08:26.87,0:08:28.86,Default,,0,0,0,,{\i1}y ensayando, pero...{\i0}
+Dialogue: 10,0:08:30.88,0:08:33.37,Default,,0,0,0,,Ahora lo único que nos falta es graduarnos.
+Dialogue: 10,0:08:33.82,0:08:35.35,Default,,0,0,0,,Eso sí, pero...
+Dialogue: 10,0:08:35.35,0:08:37.89,Default,,0,0,0,,¿realmente deberían estar aquí tan tranquilas?
+Dialogue: 10,0:08:37.89,0:08:40.53,Default,,0,0,0,,¡Pues ya quedamos en la universidad!
+Dialogue: 10,0:08:40.53,0:08:42.05,Default,,0,0,0,,¿Verdad, Ricchan?
+Dialogue: 10,0:08:42.05,0:08:43.68,Default,,0,0,0,,Es un milagro.
+Dialogue: 10,0:08:43.68,0:08:46.21,Default,,0,0,0,,De Mio-senpai y Mugi-senpai no me sorprende.
+Dialogue: 10,0:08:46.21,0:08:46.56,Default,,0,0,0,,Qué{\fscx200}-
+Dialogue: 10,0:08:47.17,0:08:50.25,Default,,0,0,0,,Mugi-senpai, tengo tijeras.
+Dialogue: 10,0:08:47.17,0:08:49.43,Default,,0,0,0,,{\an8}¿¡Qué fue lo que acaba de decir!?
 Dialogue: 10,0:08:53.73,0:08:54.72,Default,,0,0,0,,Yui-senpai...
-Dialogue: 10,0:08:55.72,0:08:57.09,Default,,0,0,0,,Isn't it cute?
-Dialogue: 10,0:08:58.22,0:08:59.95,Default,,0,0,0,,I got it!
-Dialogue: 10,0:09:01.58,0:09:03.29,Default,,0,0,0,,Now, then!{lolidk}
-Dialogue: 10,0:09:03.64,0:09:06.77,Default,,0,0,0,,I'm glad we all got into the same college.
-Dialogue: 10,0:09:06.77,0:09:08.69,Default,,0,0,0,,Let's have a toast!
-Dialogue: 10,0:09:09.29,0:09:10.81,Default,,0,0,0,,You too, Azu-nyan!
-Dialogue: 10,0:09:11.70,0:09:12.70,Default,,0,0,0,,O-Okay.
-Dialogue: 10,0:09:14.42,0:09:16.16,Default,,0,0,0,,Cheers!
-Dialogue: 10,0:09:17.13,0:09:18.30,Default,,0,0,0,,Cheers!
-Dialogue: 10,0:09:20.13,0:09:20.85,Default,,0,0,0,,Sawa-chan?!
-Dialogue: 10,0:09:23.05,0:09:25.75,Default,,0,0,0,,I'm really relieved, you know.
-Dialogue: 10,0:09:25.75,0:09:27.62,Default,,0,0,0,,You all successfully made it into college.
-Dialogue: 10,0:09:28.42,0:09:31.11,Default,,0,0,0,,Being a homeroom teacher for a senior class must be hard.
-Dialogue: 10,0:09:32.52,0:09:35.11,Default,,0,0,0,,It all went by so quickly, didn't it?
-Dialogue: 10,0:09:35.11,0:09:37.49,Default,,0,0,0,,It's already time for you guys to graduate.
-Dialogue: 10,0:09:38.16,0:09:42.29,Default,,0,0,0,,I wonder how much tea we drank in the past three years.
-Dialogue: 10,0:09:42.29,0:09:44.61,Default,,0,0,0,,Probably more than a thousand cups.
-Dialogue: 10,0:09:44.61,0:09:45.85,Default,,0,0,0,,One thousand!{She said it in English... time to change to latin ( ﾟ∀ﾟ)ｱﾊﾊ八八ﾉヽﾉヽﾉヽﾉ ＼ / ＼/ ＼}
-Dialogue: 10,0:09:45.85,0:09:47.99,Default,,0,0,0,,We're definitely Afterschool Tea Time.
-Dialogue: 10,0:09:47.99,0:09:50.93,Default,,0,0,0,,We're doing exactly what the band name suggests.
-Dialogue: 10,0:09:51.67,0:09:52.52,Default,,0,0,0,,Well,
-Dialogue: 10,0:09:52.52,0:09:55.52,Default,,0,0,0,,all we have to do is send you off...
-Dialogue: 10,0:09:55.52,0:09:57.01,Default,,0,0,0,,as long as you don't get held back.
-Dialogue: 10,0:09:57.37,0:09:58.05,Default,,0,0,0,,Held back...?
-Dialogue: 10,0:10:02.31,0:10:04.02,Default,,0,0,0,,We have a meeting next week,
-Dialogue: 10,0:10:04.98,0:10:08.71,Default,,0,0,0,,and we're going to see if you've attended enough days...
-Dialogue: 10,0:10:08.71,0:10:10.14,Default,,0,0,0,,or if you've had too many bad marks.
-Dialogue: 10,0:10:10.14,0:10:11.65,Default,,0,0,0,,It's {\i1}that{\i0} important?!
-Dialogue: 10,0:10:16.41,0:10:17.84,Default,,0,0,0,,S-S-S-Sawa-chan!
-Dialogue: 10,0:10:17.84,0:10:20.97,Default,,0,0,0,,We were just imitating Death Devil!
-Dialogue: 10,0:10:20.97,0:10:22.57,Default,,0,0,0,,All hail Death Devil!
-Dialogue: 10,0:10:22.57,0:10:24.73,Default,,0,0,0,,Your band is the best!
-Dialogue: 10,0:10:24.73,0:10:25.77,Default,,0,0,0,,So please{\fscx200}-
-Dialogue: 10,0:10:25.77,0:10:27.10,Default,,0,0,0,,Yes...?
-Dialogue: 10,0:10:28.77,0:10:31.41,Default,,0,0,0,,If you don't help us out, we might be in...
-Dialogue: 10,0:10:31.41,0:10:32.72,Default,,0,0,0,,...Dire Straits!
-Dialogue: 10,0:10:32.72,0:10:34.00,Default,,0,0,0,,She just referenced an 80's band...{Feel free to be creative. Ricchan just said 「よろしく」 in Kanji (as 「夜露死苦」), which is sometimes considered a type of yankii/yakuza/slang lingo.}
-Dialogue: 10,0:10:34.00,0:10:35.80,Default,,0,0,0,,Jokes aren't going to save you!
-Dialogue: 10,0:10:35.80,0:10:36.74,Default,,0,0,0,,Pretty please!
-Dialogue: 10,0:10:36.74,0:10:39.01,Default,,0,0,0,,Yamanaka Sawako, my beloved mentor!
-Dialogue: 10,0:10:46.24,0:10:48.10,Default,,0,0,0,,Aw, man...
-Dialogue: 10,0:10:50.17,0:10:50.56,Default,,0,0,0,,Hm?
-Dialogue: 10,0:10:52.58,0:10:53.67,Default,,0,0,0,,What's wrong?
-Dialogue: 10,0:10:53.67,0:10:54.62,Default,,0,0,0,,Hmm?
-Dialogue: 10,0:10:55.50,0:10:57.19,Default,,0,0,0,,Is it about Sawa-chan?
-Dialogue: 10,0:10:57.19,0:10:58.73,Default,,0,0,0,,No.
-Dialogue: 10,0:10:58.73,0:10:59.48,Default,,0,0,0,,What, then?
-Dialogue: 10,0:11:02.34,0:11:04.34,Default,,0,0,0,,This is definitely one of theirs...
-Dialogue: 10,0:11:09.89,0:11:15.10,Default,,0,0,0,,We might not have been able to prove ourselves as upperclassmen.
-Dialogue: 10,0:11:15.10,0:11:16.17,Default,,0,0,0,,{\an8}What?!
-Dialogue: 10,0:11:15.10,0:11:16.17,Default,,0,0,0,,What?!
-Dialogue: 10,0:11:16.68,0:11:18.21,Default,,0,0,0,,Sure, we have!
-Dialogue: 10,0:11:18.21,0:11:19.17,Default,,0,0,0,,We're...
-Dialogue: 10,0:11:19.49,0:11:20.58,Default,,0,0,0,,Taller!
-Dialogue: 10,0:11:20.58,0:11:21.66,Default,,0,0,0,,Older!
-Dialogue: 10,0:11:21.66,0:11:22.50,Default,,0,0,0,,More lively!
-Dialogue: 10,0:11:23.20,0:11:24.61,Default,,0,0,0,,Anything better?
-Dialogue: 10,0:11:24.61,0:11:25.47,Default,,0,0,0,,I...
-Dialogue: 10,0:11:26.55,0:11:29.35,Default,,0,0,0,,want to do something an upperclassman would do!
-Dialogue: 10,0:11:32.94,0:11:34.86,Default,,0,0,0,,Good idea!
-Dialogue: 10,0:11:34.86,0:11:35.91,Default,,0,0,0,,Let's do it, Yui!
-Dialogue: 10,0:11:35.91,0:11:36.70,Default,,0,0,0,,Great idea!
-Dialogue: 10,0:11:38.06,0:11:39.99,Default,,0,0,0,,What should we do?
-Dialogue: 10,0:11:39.99,0:11:42.30,Default,,0,0,0,,We should give her a present.
-Dialogue: 10,0:11:42.30,0:11:44.53,Default,,0,0,0,,Something that fits Azu-nyan's personality.
-Dialogue: 10,0:11:47.19,0:11:48.04,Default,,0,0,0,,There they are.
-Dialogue: 10,0:11:48.46,0:11:50.42,Default,,0,0,0,,I'm so excited.
-Dialogue: 10,0:11:50.42,0:11:52.14,Default,,0,0,0,,We need to keep this a secret.
-Dialogue: 10,0:11:52.14,0:11:53.13,Default,,0,0,0,,Hey...
-Dialogue: 10,0:11:53.72,0:11:55.08,Default,,0,0,0,,A-Azu-nyan?!
-Dialogue: 10,0:11:56.26,0:11:58.13,Default,,0,0,0,,You've been littering everywhere.
-Dialogue: 10,0:11:58.49,0:12:01.66,Default,,0,0,0,,I thought we might get lost on the way back...
-Dialogue: 10,0:12:02.49,0:12:03.72,Default,,0,0,0,,I picked them all up.
-Dialogue: 10,0:12:03.72,0:12:06.92,Default,,0,0,0,,I'll never be able to find my way back now...
-Dialogue: 10,0:12:06.92,0:12:08.52,Default,,0,0,0,,Sure you will.
-Dialogue: 10,0:12:08.52,0:12:09.73,Default,,0,0,0,,Let's go.
-Dialogue: 10,0:12:09.73,0:12:11.34,Default,,0,0,0,,Okay...
-Dialogue: 10,0:12:20.23,0:12:22.54,Default,,0,0,0,,Something that Azusa-chan would like?
-Dialogue: 10,0:12:22.54,0:12:23.57,Default,,0,0,0,,Yeah.
-Dialogue: 10,0:12:23.57,0:12:26.49,Default,,0,0,0,,It can be anything.
-Dialogue: 10,0:12:27.30,0:12:29.59,Default,,0,0,0,,Hmm...
-Dialogue: 10,0:12:30.52,0:12:32.91,Default,,0,0,0,,Has she said anything to you?
-Dialogue: 10,0:12:32.91,0:12:34.39,Default,,0,0,0,,She's in your class, so...
-Dialogue: 10,0:12:34.39,0:12:37.75,Default,,0,0,0,,Has she said, "My upperclassmen are so awesome!" or anything like that?
-Dialogue: 10,0:12:38.21,0:12:39.42,Default,,0,0,0,,Uh...
-Dialogue: 10,0:12:39.74,0:12:41.92,Default,,0,0,0,,Go on!
-Dialogue: 10,0:12:42.71,0:12:47.43,Default,,0,0,0,,She said she wanted you guys to take practice {\i1}a bit{\i0} more seriously,
-Dialogue: 10,0:12:47.43,0:12:52.12,Default,,0,0,0,,and keep the room just {\i1}a bit{\i0} cleaner,
-Dialogue: 10,0:12:52.12,0:12:55.96,Default,,0,0,0,,and cut back on the hugging.
-Dialogue: 10,0:12:55.96,0:12:57.35,Default,,0,0,0,,Onee-chan!
-Dialogue: 10,0:12:58.08,0:13:00.49,Default,,0,0,0,,Nothing out of the ordinary.
-Dialogue: 10,0:13:04.14,0:13:08.45,Default,,0,0,0,,I'm surprised Azu-nyan stayed in the club for so long.
-Dialogue: 10,0:13:08.45,0:13:09.26,Default,,0,0,0,,But...
-Dialogue: 10,0:13:09.87,0:13:14.39,Default,,0,0,0,,Azusa-chan always talks about you!
-Dialogue: 10,0:13:14.39,0:13:15.48,Default,,0,0,0,,Really?
-Dialogue: 10,0:13:15.48,0:13:16.73,Default,,0,0,0,,Really!
-Dialogue: 10,0:13:18.56,0:13:22.16,Default,,0,0,0,,Besides, Azusa-chan joined the light music club
-Dialogue: 10,0:13:22.16,0:13:24.70,Default,,0,0,0,,because she heard you guys playing.
-Dialogue: 10,0:13:25.94,0:13:27.91,Default,,0,0,0,,That's right.
-Dialogue: 10,0:13:30.26,0:13:30.76,Default,,0,0,0,,Oh!
-Dialogue: 10,0:13:31.17,0:13:34.52,Default,,0,0,0,,Why don't you graduate with her, then?
-Dialogue: 10,0:13:34.84,0:13:35.46,Default,,0,0,0,,Huh?
-Dialogue: 10,0:13:39.05,0:13:41.82,Default,,0,0,0,,I was kidding, Onee-chan!
+Dialogue: 10,0:08:55.72,0:08:57.09,Default,,0,0,0,,¿Está bonito, verdad?
+Dialogue: 10,0:08:58.22,0:08:59.95,Default,,0,0,0,,¡Ya se abrió!
+Dialogue: 10,0:09:01.58,0:09:03.29,Default,,0,0,0,,¡A comer se ha dicho!
+Dialogue: 10,0:09:03.64,0:09:06.77,Default,,0,0,0,,Qué bueno que todas quedamos en la misma universidad.
+Dialogue: 10,0:09:06.77,0:09:08.69,Default,,0,0,0,,¡Hay que brindar por eso!
+Dialogue: 10,0:09:09.29,0:09:10.81,Default,,0,0,0,,¡Vamos, tú también, Azu-nyan!
+Dialogue: 10,0:09:11.70,0:09:12.70,Default,,0,0,0,,S-Sí.
+Dialogue: 10,0:09:14.42,0:09:16.16,Default,,0,0,0,,¡Salud!
+Dialogue: 10,0:09:17.13,0:09:18.30,Default,,0,0,0,,¡Salud!
+Dialogue: 10,0:09:20.13,0:09:20.85,Default,,0,0,0,,¿¡Sawa-chan!?
+Dialogue: 10,0:09:23.05,0:09:25.75,Default,,0,0,0,,No saben cuánto me alivia
+Dialogue: 10,0:09:25.75,0:09:27.62,Default,,0,0,0,,que todas hayan quedado en la universidad.
+Dialogue: 10,0:09:28.42,0:09:31.11,Default,,0,0,0,,Debe ser difícil estar a cargo de un grupo de tercer año.
+Dialogue: 10,0:09:32.52,0:09:35.11,Default,,0,0,0,,Todo pasó en un abrir y cerrar de ojos.
+Dialogue: 10,0:09:35.11,0:09:37.49,Default,,0,0,0,,Quién iba a pensar que iba a verlas graduarse tan rápido.
+Dialogue: 10,0:09:38.16,0:09:42.29,Default,,0,0,0,,Me pregunto cuánto té hemos tomado en estos tres años.
+Dialogue: 10,0:09:42.29,0:09:44.61,Default,,0,0,0,,Quizás más de unas mil tazas.
+Dialogue: 10,0:09:44.61,0:09:45.85,Default,,0,0,0,,¡{\i1}Thousand{\i0}!
+Dialogue: 10,0:09:45.85,0:09:47.99,Default,,0,0,0,,No por nada somos Houkago Tea Time.
+Dialogue: 10,0:09:47.99,0:09:50.93,Default,,0,0,0,,Sí que le hacemos honor a nuestro nombre.
+Dialogue: 10,0:09:51.67,0:09:52.52,Default,,0,0,0,,Bueno,
+Dialogue: 10,0:09:52.52,0:09:55.52,Default,,0,0,0,,lo único que queda es desearles lo mejor...
+Dialogue: 10,0:09:55.52,0:09:57.01,Default,,0,0,0,,siempre y cuando no repitan el año.
+Dialogue: 10,0:09:57.37,0:09:58.05,Default,,0,0,0,,¿Repetir el año...?
+Dialogue: 10,0:10:02.31,0:10:04.02,Default,,0,0,0,,Tenemos una junta la próxima semana,
+Dialogue: 10,0:10:04.98,0:10:08.71,Default,,0,0,0,,vamos a verificar si tienen las asistencias suficientes
+Dialogue: 10,0:10:08.71,0:10:10.14,Default,,0,0,0,,y si todas sus calificaciones son aprobatorias.
+Dialogue: 10,0:10:10.14,0:10:11.65,Default,,0,0,0,,¡Suena a una junta muy importante!
+Dialogue: 10,0:10:16.41,0:10:17.84,Default,,0,0,0,,¡S-S-S-Sawa-chan!
+Dialogue: 10,0:10:17.84,0:10:20.97,Default,,0,0,0,,¡Hace rato estábamos imitando a Death Devil!
+Dialogue: 10,0:10:20.97,0:10:22.57,Default,,0,0,0,,¡Death Devil es lo máximo!
+Dialogue: 10,0:10:22.57,0:10:24.73,Default,,0,0,0,,¡Sawa-chan es mi integrante favorita!
+Dialogue: 10,0:10:24.73,0:10:25.77,Default,,0,0,0,,Así que{\fscx200}-
+Dialogue: 10,0:10:25.77,0:10:27.10,Default,,0,0,0,,¿Así que qué...?
+Dialogue: 10,0:10:28.77,0:10:31.41,Default,,0,0,0,,¡Tienes que ayudarnos, como antigua miembra del club!
+Dialogue: 10,0:10:31.41,0:10:32.72,Default,,0,0,0,,¡No siempre las cosas son como debieran ser!
+Dialogue: 10,0:10:32.72,0:10:34.00,Default,,0,0,0,,Pobre soñadora...{ -es: eh, pudo salir mejor }
+Dialogue: 10,0:10:34.00,0:10:35.80,Default,,0,0,0,,Aunque me lo pidan ahora...
+Dialogue: 10,0:10:35.80,0:10:36.74,Default,,0,0,0,,¡Por favor!
+Dialogue: 10,0:10:36.74,0:10:39.01,Default,,0,0,0,,¡Yamanaka Sawako, la profesora inigualable!
+Dialogue: 10,0:10:46.24,0:10:48.10,Default,,0,0,0,,Rayos...
+Dialogue: 10,0:10:50.17,0:10:50.56,Default,,0,0,0,,¿Hm?
+Dialogue: 10,0:10:52.58,0:10:53.67,Default,,0,0,0,,¿Qué pasó?
+Dialogue: 10,0:10:53.67,0:10:54.62,Default,,0,0,0,,¿Hmm?
+Dialogue: 10,0:10:55.50,0:10:57.19,Default,,0,0,0,,¿Es sobre lo que dijo Sawa-chan?
+Dialogue: 10,0:10:57.19,0:10:58.73,Default,,0,0,0,,No, no es eso.
+Dialogue: 10,0:10:58.73,0:10:59.48,Default,,0,0,0,,Hm...
+Dialogue: 10,0:11:02.34,0:11:04.34,Default,,0,0,0,,Se le debió haber caído...
+Dialogue: 10,0:11:09.89,0:11:15.10,Default,,0,0,0,,Pensaba que quizás no hemos dado lo mejor de nosotras como senpais antes de graduarnos.
+Dialogue: 10,0:11:15.10,0:11:16.17,Default,,0,0,0,,{\an8}¿¡Eh!?
+Dialogue: 10,0:11:15.10,0:11:16.17,Default,,0,0,0,,¿¡Eh!?
+Dialogue: 10,0:11:16.68,0:11:18.21,Default,,0,0,0,,¿De qué hablas?
+Dialogue: 10,0:11:18.21,0:11:19.17,Default,,0,0,0,,Nosotras...
+Dialogue: 10,0:11:19.49,0:11:20.58,Default,,0,0,0,,¡Somos altas!
+Dialogue: 10,0:11:20.58,0:11:21.66,Default,,0,0,0,,¡Tenemos mayor edad!
+Dialogue: 10,0:11:21.66,0:11:22.50,Default,,0,0,0,,¡Estamos llenas de energía!
+Dialogue: 10,0:11:23.20,0:11:24.61,Default,,0,0,0,,¿Eso es todo?
+Dialogue: 10,0:11:24.61,0:11:25.47,Default,,0,0,0,,Yo...
+Dialogue: 10,0:11:26.55,0:11:29.35,Default,,0,0,0,,¡Quiero hacer algo que me haga sentir como senpai!
+Dialogue: 10,0:11:32.94,0:11:34.86,Default,,0,0,0,,¡Suena bien!
+Dialogue: 10,0:11:34.86,0:11:35.91,Default,,0,0,0,,¡Hagámoslo, Yui!
+Dialogue: 10,0:11:35.91,0:11:36.70,Default,,0,0,0,,¡Buena idea!
+Dialogue: 10,0:11:38.06,0:11:39.99,Default,,0,0,0,,¿Pero, qué hacemos?
+Dialogue: 10,0:11:39.99,0:11:42.30,Default,,0,0,0,,Podría ser alguna especie de regalo.
+Dialogue: 10,0:11:42.30,0:11:44.53,Default,,0,0,0,,¡Algo que sea muy "Azu-nyan"!
+Dialogue: 10,0:11:47.19,0:11:48.04,Default,,0,0,0,,Ahí están.
+Dialogue: 10,0:11:48.46,0:11:50.42,Default,,0,0,0,,¡Qué emoción!
+Dialogue: 10,0:11:50.42,0:11:52.14,Default,,0,0,0,,Tenemos que mantenerlo en secreto.
+Dialogue: 10,0:11:52.14,0:11:53.13,Default,,0,0,0,,Senpai...
+Dialogue: 10,0:11:53.72,0:11:55.08,Default,,0,0,0,,¿¡A-Azu-nyan!?
+Dialogue: 10,0:11:56.26,0:11:58.13,Default,,0,0,0,,Hay un caminito de basura hasta aquí...
+Dialogue: 10,0:11:58.49,0:12:01.66,Default,,0,0,0,,Pensé que nos podría servir si nos perdíamos...
+Dialogue: 10,0:12:02.49,0:12:03.72,Default,,0,0,0,,La recogí toda.
+Dialogue: 10,0:12:03.72,0:12:06.92,Default,,0,0,0,,¡Ah! Ya no podremos regresar al salón del club...
+Dialogue: 10,0:12:06.92,0:12:08.52,Default,,0,0,0,,Como si eso fuera a pasar.
+Dialogue: 10,0:12:08.52,0:12:09.73,Default,,0,0,0,,Vámonos.
+Dialogue: 10,0:12:09.73,0:12:11.34,Default,,0,0,0,,Bueno...
+Dialogue: 10,0:12:20.23,0:12:22.54,Default,,0,0,0,,¿Algo que haga feliz a Azusa-chan?
+Dialogue: 10,0:12:22.54,0:12:23.57,Default,,0,0,0,,Sí.
+Dialogue: 10,0:12:23.57,0:12:26.49,Default,,0,0,0,,Puede ser lo que sea.
+Dialogue: 10,0:12:27.30,0:12:29.59,Default,,0,0,0,,Hmm, pues...
+Dialogue: 10,0:12:30.52,0:12:32.91,Default,,0,0,0,,¿Algo que la hayas escuchado decir?
+Dialogue: 10,0:12:32.91,0:12:34.39,Default,,0,0,0,,Están en la misma clase y todo.
+Dialogue: 10,0:12:34.39,0:12:37.75,Default,,0,0,0,,¿Algo así como "¡mis senpais son geniales!"?
+Dialogue: 10,0:12:38.21,0:12:39.42,Default,,0,0,0,,Em...
+Dialogue: 10,0:12:39.74,0:12:41.92,Default,,0,0,0,,¡Dímelo todo!
+Dialogue: 10,0:12:42.71,0:12:47.43,Default,,0,0,0,,Ha dicho que le gustaría que se tomaran los ensayos más en serio...
+Dialogue: 10,0:12:47.43,0:12:52.12,Default,,0,0,0,,que se tomaran la molestia de limpiar el salón del club...
+Dialogue: 10,0:12:52.12,0:12:55.96,Default,,0,0,0,,y que dejaras de abrazarla tanto...
+Dialogue: 10,0:12:55.96,0:12:57.35,Default,,0,0,0,,¡Onee-chan!
+Dialogue: 10,0:12:58.08,0:13:00.49,Default,,0,0,0,,Lo mismo de siempre, entonces.
+Dialogue: 10,0:13:04.14,0:13:08.45,Default,,0,0,0,,Qué suerte tenemos de que Azu-nyan no se haya ido del club...
+Dialogue: 10,0:13:08.45,0:13:09.26,Default,,0,0,0,,Pero...
+Dialogue: 10,0:13:09.87,0:13:14.39,Default,,0,0,0,,¡Azusa-chan se la pasa hablando sobre el club!
+Dialogue: 10,0:13:14.39,0:13:15.48,Default,,0,0,0,,¿De verdad?
+Dialogue: 10,0:13:15.48,0:13:16.73,Default,,0,0,0,,¡De verdad!
+Dialogue: 10,0:13:18.56,0:13:22.16,Default,,0,0,0,,Además, Azusa-chan quiso unirse al club
+Dialogue: 10,0:13:22.16,0:13:24.70,Default,,0,0,0,,después de haber escuchado su concierto.
+Dialogue: 10,0:13:25.94,0:13:27.91,Default,,0,0,0,,Tienes razón.
+Dialogue: 10,0:13:30.26,0:13:30.76,Default,,0,0,0,,¡Ah!
+Dialogue: 10,0:13:31.17,0:13:34.52,Default,,0,0,0,,¿Qué tal si se gradúan junto a ella?
+Dialogue: 10,0:13:34.84,0:13:35.46,Default,,0,0,0,,¿Eh?
+Dialogue: 10,0:13:39.05,0:13:41.82,Default,,0,0,0,,¡Onee-chan, era broma!
 Dialogue: 10,0:13:58.10,0:13:59.37,Default,,0,0,0,,Azu-nyan...
-Dialogue: 10,0:14:02.25,0:14:04.69,Default,,0,0,0,,What do you want?!
-Dialogue: 10,0:14:20.04,0:14:21.25,Default,,0,0,0,,Yui-chan!
-Dialogue: 10,0:14:23.01,0:14:25.05,Default,,0,0,0,,Morning, Mugi-chan!
-Dialogue: 10,0:14:26.17,0:14:28.28,Default,,0,0,0,,Gitah-chan left some marks on your face.
-Dialogue: 10,0:14:28.28,0:14:30.11,Default,,0,0,0,,I slept with him last night.{uh... yeah.}{ehehehe}
-Dialogue: 10,0:14:31.17,0:14:32.38,Default,,0,0,0,,It's so cold!
-Dialogue: 10,0:14:33.62,0:14:35.43,Default,,0,0,0,,Can I hold your hand?
-Dialogue: 10,0:14:35.43,0:14:36.12,Default,,0,0,0,,Sure.
-Dialogue: 10,0:14:36.94,0:14:37.92,Default,,0,0,0,,Ritsu, Ritsu!
-Dialogue: 10,0:14:37.92,0:14:38.66,Default,,0,0,0,,Yeah?
-Dialogue: 10,0:14:38.66,0:14:41.52,Default,,0,0,0,,I wrote some new lyrics last night before I went to bed.
-Dialogue: 10,0:14:41.52,0:14:43.05,Default,,0,0,0,,Oh, a new song?
-Dialogue: 10,0:14:43.05,0:14:44.54,Default,,0,0,0,,Ice-Creamy Love...{said "Guy" originally, but doesn't she say "ai"? I feel "love" is more appropriate because we know they're all lesbians and men don't exist}
-Dialogue: 10,0:14:45.14,0:14:47.30,Default,,0,0,0,,Let's get Mugi to write the music!
-Dialogue: 10,0:14:47.89,0:14:49.74,Default,,0,0,0,,Ricchan! Mio-chan!
-Dialogue: 10,0:14:50.40,0:14:51.60,Default,,0,0,0,,Morning!
-Dialogue: 10,0:14:51.60,0:14:52.72,Default,,0,0,0,,Morning!
-Dialogue: 10,0:14:53.14,0:14:56.01,Default,,0,0,0,,I got sweaty because your hands were so warm, Mugi-chan!
-Dialogue: 10,0:14:56.01,0:14:59.57,Default,,0,0,0,,My hands are frozen because yours are so cold, Akiyama-san!
-Dialogue: 10,0:14:59.57,0:15:00.69,Default,,0,0,0,,What's that supposed to mean?
-Dialogue: 10,0:15:01.68,0:15:04.07,Default,,0,0,0,,Did you think of anything to give to Azu-nyan?
-Dialogue: 10,0:15:04.07,0:15:04.90,Default,,0,0,0,,What about you?
-Dialogue: 10,0:15:04.90,0:15:07.40,Default,,0,0,0,,I fell asleep while I was thinking.
-Dialogue: 10,0:15:07.40,0:15:08.53,Default,,0,0,0,,Same here.
-Dialogue: 10,0:15:08.53,0:15:09.82,Default,,0,0,0,,I didn't even take my socks off.
-Dialogue: 10,0:15:09.82,0:15:11.45,Default,,0,0,0,,I take mine off before I get into bed.
-Dialogue: 10,0:15:11.45,0:15:12.60,Default,,0,0,0,,What?!
-Dialogue: 10,0:15:12.60,0:15:14.61,Default,,0,0,0,,You're so lewd, Mio-chan!
-Dialogue: 10,0:15:14.61,0:15:16.18,Default,,0,0,0,,They're just socks!
-Dialogue: 10,0:15:16.45,0:15:19.97,Default,,0,0,0,,{\an8}We should make reservations as early as possible.
-Dialogue: 10,0:15:17.75,0:15:18.62,Default,,0,0,0,,Morning!
-Dialogue: 10,0:15:18.62,0:15:19.97,Default,,0,0,0,,You're early today.
-Dialogue: 10,0:15:19.97,0:15:21.11,Default,,0,0,0,,{\an8}Yeah.
-Dialogue: 10,0:15:19.97,0:15:22.68,Default,,0,0,0,,We don't have many other opportunities to meet.
-Dialogue: 10,0:15:23.69,0:15:25.21,Default,,0,0,0,,Good idea.
-Dialogue: 10,0:15:25.21,0:15:26.59,Default,,0,0,0,,Good morning, Nodoka-chan!
+Dialogue: 10,0:14:02.25,0:14:04.69,Default,,0,0,0,,¿¡Qué podemos darte!?
+Dialogue: 10,0:14:20.04,0:14:21.25,Default,,0,0,0,,¡Yui-chan!
+Dialogue: 10,0:14:23.01,0:14:25.05,Default,,0,0,0,,¡Mugi-chan, buenos días!
+Dialogue: 10,0:14:26.17,0:14:28.28,Default,,0,0,0,,Tienes marcas de Gitah-chan.
+Dialogue: 10,0:14:28.28,0:14:30.11,Default,,0,0,0,,Es que se durmió conmigo.
+Dialogue: 10,0:14:31.17,0:14:32.38,Default,,0,0,0,,¡Qué frío!
+Dialogue: 10,0:14:33.62,0:14:35.43,Default,,0,0,0,,¿Me prestas tus manos?
+Dialogue: 10,0:14:35.43,0:14:36.12,Default,,0,0,0,,Claro.
+Dialogue: 10,0:14:36.94,0:14:37.92,Default,,0,0,0,,¡Ritsu, Ritsu!
+Dialogue: 10,0:14:37.92,0:14:38.66,Default,,0,0,0,,¿Qué?
+Dialogue: 10,0:14:38.66,0:14:41.52,Default,,0,0,0,,Anoche escribí una letra nueva antes de irme a dormir.
+Dialogue: 10,0:14:41.52,0:14:43.05,Default,,0,0,0,,¿Oh, para una canción nueva?
+Dialogue: 10,0:14:43.05,0:14:44.54,Default,,0,0,0,,¿Helado sabor a amor?{ -es: seh }
+Dialogue: 10,0:14:45.14,0:14:47.30,Default,,0,0,0,,¡Pidámosle a Mugi que haga la melodía!
+Dialogue: 10,0:14:47.89,0:14:49.74,Default,,0,0,0,,¡Ricchan! ¡Mio-chan!
+Dialogue: 10,0:14:50.40,0:14:51.60,Default,,0,0,0,,¡Buenos días!
+Dialogue: 10,0:14:51.60,0:14:52.72,Default,,0,0,0,,¡Buenos días!
+Dialogue: 10,0:14:53.14,0:14:56.01,Default,,0,0,0,,Las manos de Mugi-chan están tan calientitas que empecé a sudar.
+Dialogue: 10,0:14:56.01,0:14:59.57,Default,,0,0,0,,Las manos de Akiyama-san están tan frías que me empecé a congelar.
+Dialogue: 10,0:14:59.57,0:15:00.69,Default,,0,0,0,,¿Eso qué?
+Dialogue: 10,0:15:01.68,0:15:04.07,Default,,0,0,0,,¿Se les ocurrió un regalo para Azu-nyan?
+Dialogue: 10,0:15:04.07,0:15:04.90,Default,,0,0,0,,¿Qué hay de ti?
+Dialogue: 10,0:15:04.90,0:15:07.40,Default,,0,0,0,,Me quedé dormida pensando en eso...
+Dialogue: 10,0:15:07.40,0:15:08.53,Default,,0,0,0,,Yo también.
+Dialogue: 10,0:15:08.53,0:15:09.82,Default,,0,0,0,,Con todo y calcetines puestos.
+Dialogue: 10,0:15:09.82,0:15:11.45,Default,,0,0,0,,Yo me los quito antes de dormir.
+Dialogue: 10,0:15:11.45,0:15:12.60,Default,,0,0,0,,¿¡Qué cosa!?
+Dialogue: 10,0:15:12.60,0:15:14.61,Default,,0,0,0,,¡Mio-chan, qué audaz!
+Dialogue: 10,0:15:14.61,0:15:16.18,Default,,0,0,0,,¡Solo los calcetines!
+Dialogue: 10,0:15:16.45,0:15:19.97,Default,,0,0,0,,{\an8}Hay que reservar lo antes posible.
+Dialogue: 10,0:15:17.75,0:15:18.62,Default,,0,0,0,,¡Buenos días!
+Dialogue: 10,0:15:18.62,0:15:19.97,Default,,0,0,0,,Llegaron temprano.
+Dialogue: 10,0:15:19.97,0:15:21.11,Default,,0,0,0,,{\an8}Sí.
+Dialogue: 10,0:15:19.97,0:15:22.68,Default,,0,0,0,,Ya nos quedan pocos días de venir a la escuela.{ -es: no me convence }
+Dialogue: 10,0:15:23.69,0:15:25.21,Default,,0,0,0,,Me parece buena idea.
+Dialogue: 10,0:15:25.21,0:15:26.59,Default,,0,0,0,,¡Buenos días, Nodoka-chan!
 Dialogue: 10,0:15:26.59,0:15:27.46,Default,,0,0,0,,Oh, good morning.
 Dialogue: 10,0:15:28.47,0:15:30.76,Default,,0,0,0,,Do you want to make reservations tomorrow, then?
 Dialogue: 10,0:15:30.76,0:15:32.92,Default,,0,0,0,,We can go swimsuit shopping afterwards.
