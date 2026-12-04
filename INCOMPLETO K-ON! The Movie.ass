@@ -1036,92 +1036,93 @@ Dialogue: 10,0:15:19.97,0:15:21.11,Default,,0,0,0,,{\an8}Sí.
 Dialogue: 10,0:15:19.97,0:15:22.68,Default,,0,0,0,,Ya nos quedan pocos días de venir a la escuela.{ -es: no me convence }
 Dialogue: 10,0:15:23.69,0:15:25.21,Default,,0,0,0,,Me parece buena idea.
 Dialogue: 10,0:15:25.21,0:15:26.59,Default,,0,0,0,,¡Buenos días, Nodoka-chan!
-Dialogue: 10,0:15:26.59,0:15:27.46,Default,,0,0,0,,Oh, good morning.
-Dialogue: 10,0:15:28.47,0:15:30.76,Default,,0,0,0,,Do you want to make reservations tomorrow, then?
-Dialogue: 10,0:15:30.76,0:15:32.92,Default,,0,0,0,,We can go swimsuit shopping afterwards.
-Dialogue: 10,0:15:32.92,0:15:35.22,Default,,0,0,0,,I've never been to Hawaii before!
-Dialogue: 10,0:15:35.67,0:15:37.11,Default,,0,0,0,,They're talking about Hawaii,
+Dialogue: 10,0:15:26.59,0:15:27.46,Default,,0,0,0,,Ah, buenos días.
+Dialogue: 10,0:15:28.47,0:15:30.76,Default,,0,0,0,,¿Entonces mañana hacemos la resservación?
+Dialogue: 10,0:15:30.76,0:15:32.92,Default,,0,0,0,,Hay que ir a comprar trajes de baño después.
+Dialogue: 10,0:15:32.92,0:15:35.22,Default,,0,0,0,,¡Es la primera vez que voy a Hawái!
+Dialogue: 10,0:15:35.67,0:15:37.11,Default,,0,0,0,,Dijeron "Hawái",
 Dialogue: 10,0:15:37.11,0:15:37.72,Default,,0,0,0,,Mugi-chan.
-Dialogue: 10,0:15:38.15,0:15:38.81,Default,,0,0,0,,Yeah.
-Dialogue: 10,0:15:39.36,0:15:41.77,Default,,0,0,0,,Hey, are you going to Hawaii?
-Dialogue: 10,0:15:41.77,0:15:42.40,Default,,0,0,0,,Yeah!
-Dialogue: 10,0:15:42.40,0:15:44.12,Default,,0,0,0,,For our graduation trip.
-Dialogue: 10,0:15:44.12,0:15:45.36,Default,,0,0,0,,What about the light music club?
-Dialogue: 10,0:15:45.36,0:15:46.62,Default,,0,0,0,,Are you going anywhere?
-Dialogue: 10,0:15:48.73,0:15:49.72,Default,,0,0,0,,Ricchan!
-Dialogue: 10,0:15:49.72,0:15:50.81,Default,,0,0,0,,What'cha want?
-Dialogue: 10,0:15:50.81,0:15:51.74,Default,,0,0,0,,{\an8}When we get guidebooks,
-Dialogue: 10,0:15:52.10,0:15:54.88,Default,,0,0,0,,The volleyball team is going on a graduation trip.
-Dialogue: 10,0:15:52.10,0:15:54.88,Default,,0,0,0,,{\an8}we should each get one, right?
-Dialogue: 10,0:15:54.88,0:15:55.97,Default,,0,0,0,,Really?
-Dialogue: 10,0:15:55.97,0:15:57.64,Default,,0,0,0,,Let's go, too!
-Dialogue: 10,0:15:58.08,0:15:59.58,Default,,0,0,0,,When are you guys going?
-Dialogue: 10,0:16:00.00,0:16:02.00,Default,,0,0,0,,A week before graduation.
-Dialogue: 10,0:16:02.00,0:16:03.46,Default,,0,0,0,,It's cheaper around that time.
-Dialogue: 10,0:16:03.92,0:16:05.33,Default,,0,0,0,,Hear that, Ricchan?
-Dialogue: 10,0:16:05.33,0:16:07.52,Default,,0,0,0,,Must be because it's before spring break.
-Dialogue: 10,0:16:07.52,0:16:09.38,Default,,0,0,0,,Why don't we go too?
-Dialogue: 10,0:16:11.26,0:16:12.41,Default,,0,0,0,,Nope!
-Dialogue: 10,0:16:12.41,0:16:13.50,Default,,0,0,0,,They do what they do,
-Dialogue: 10,0:16:13.50,0:16:14.50,Default,,0,0,0,,and we do what we do!
-Dialogue: 10,0:16:14.50,0:16:16.23,Default,,0,0,0,,What?!
-Dialogue: 10,0:16:14.50,0:16:16.23,Default,,0,0,0,,{\an8}What?!
-Dialogue: 10,0:16:17.11,0:16:21.48,Default,,0,0,0,,Besides, we need to think of something for Azusa first.
-Dialogue: 10,0:16:21.48,0:16:22.56,Default,,0,0,0,,Can I have your attention, everyone?
-Dialogue: 10,0:16:23.12,0:16:27.31,Default,,0,0,0,,I'd like to do something for\N Sawako-sensei at the graduation ceremony.
-Dialogue: 10,0:16:27.70,0:16:28.96,Default,,0,0,0,,Any ideas?
-Dialogue: 10,0:16:28.96,0:16:30.88,Default,,0,0,0,,We'll keep this a secret, of course.
-Dialogue: 10,0:16:30.88,0:16:32.14,Default,,0,0,0,,What do you think?
-Dialogue: 10,0:16:32.14,0:16:33.70,Default,,0,0,0,,Should we make her cry?
-Dialogue: 10,0:16:34.21,0:16:35.54,Default,,0,0,0,,We could all sing the school song!
-Dialogue: 10,0:16:37.72,0:16:40.12,Default,,0,0,0,,What does Sawako-sensei like?{school theme, heavy metal arrangement. HERE WE GO}
-Dialogue: 10,0:16:40.12,0:16:41.53,Default,,0,0,0,,I'm not sure.
-Dialogue: 10,0:16:41.53,0:16:42.70,Default,,0,0,0,,And so...!
-Dialogue: 10,0:16:43.21,0:16:45.75,Default,,0,0,0,,I think we should go on a graduation trip!
-Dialogue: 10,0:16:46.58,0:16:47.90,Default,,0,0,0,,This again...
-Dialogue: 10,0:16:47.90,0:16:51.55,Default,,0,0,0,,Come to think of it, we all got our passports!
-Dialogue: 10,0:16:51.84,0:16:55.12,Default,,0,0,0,,Aren't we supposed to think of something for Azusa first?
-Dialogue: 10,0:16:56.17,0:16:58.71,Default,,0,0,0,,Sure we will, but...
-Dialogue: 10,0:16:58.71,0:16:59.68,Default,,0,0,0,,No!
-Dialogue: 10,0:17:00.31,0:17:03.52,Default,,0,0,0,,You always leave everything until the last minute.
-Dialogue: 10,0:17:03.86,0:17:05.08,Default,,0,0,0,,Who cares?
-Dialogue: 10,0:17:05.08,0:17:06.10,Default,,0,0,0,,You're so uptight!
-Dialogue: 10,0:17:06.48,0:17:09.15,Default,,0,0,0,,Oh, I interviewed Ui.
-Dialogue: 10,0:17:09.76,0:17:11.48,Default,,0,0,0,,Let's hear it.
-Dialogue: 10,0:17:11.48,0:17:12.48,Default,,0,0,0,,Sure.
-Dialogue: 10,0:17:12.48,0:17:13.74,Default,,0,0,0,,Ui said...
-Dialogue: 10,0:17:14.14,0:17:15.09,Default,,0,0,0,,Hold it!
-Dialogue: 10,0:17:15.09,0:17:15.74,Default,,0,0,0,,What's that?
-Dialogue: 10,0:17:16.05,0:17:18.06,Default,,0,0,0,,Animal caricatures!{Literally "Caricatures of Animals," a national treasure that illustrates animals and their lifestyle. Sometimes considered the very origin of manga.}
-Dialogue: 10,0:17:18.06,0:17:20.09,Default,,0,0,0,,I was looking through my textbook the other{\fscx200}-
-Dialogue: 10,0:17:20.09,0:17:21.79,Default,,0,0,0,,So, what about Ui-chan?
-Dialogue: 10,0:17:21.79,0:17:22.72,Default,,0,0,0,,Oh, right.
-Dialogue: 10,0:17:22.72,0:17:24.04,Default,,0,0,0,,Ui said...
-Dialogue: 10,0:17:24.04,0:17:27.14,Default,,0,0,0,,maybe we could stay in school for another year,
-Dialogue: 10,0:17:27.14,0:17:30.46,Default,,0,0,0,,and graduate with Azu-nyan.
-Dialogue: 10,0:17:31.02,0:17:33.26,Default,,0,0,0,,You want to repeat a year as a {\i1}gift?{\i0}
-Dialogue: 10,0:17:33.66,0:17:34.44,Default,,0,0,0,,Yeah!
-Dialogue: 10,0:17:35.14,0:17:35.84,Default,,0,0,0,,We'll repeat a year!
-Dialogue: 10,0:17:36.10,0:17:36.34,Default,,0,0,0,,Huh?
-Dialogue: 10,0:17:39.69,0:17:40.72,Default,,0,0,0,,What's going on?!
-Dialogue: 10,0:17:41.27,0:17:41.85,Default,,0,0,0,,Nothing...
-Dialogue: 10,0:17:42.20,0:17:43.85,Default,,0,0,0,,You're definitely hiding something.
-Dialogue: 10,0:17:43.85,0:17:44.85,Default,,0,0,0,,Is that so?
-Dialogue: 10,0:17:45.19,0:17:46.24,Default,,0,0,0,,And...
-Dialogue: 10,0:17:46.24,0:17:47.77,Default,,0,0,0,,were you talking about repeating a year?
-Dialogue: 10,0:17:47.77,0:17:50.48,Default,,0,0,0,,We all have our own problems...
-Dialogue: 10,0:17:50.48,0:17:52.36,Default,,0,0,0,,How much did you hear, Azusa-chan?
-Dialogue: 10,0:17:52.74,0:17:54.26,Default,,0,0,0,,It wasn't on purpose,
-Dialogue: 10,0:17:54.26,0:17:54.96,Default,,0,0,0,,I just happened to overhear.
-Dialogue: 10,0:17:54.96,0:17:56.02,Default,,0,0,0,,You just misheard it...
-Dialogue: 10,0:17:56.02,0:17:56.72,Default,,0,0,0,,Probably...
-Dialogue: 10,0:17:56.72,0:17:57.59,Default,,0,0,0,,Misheard it...
-Dialogue: 10,0:17:57.59,0:17:59.09,Default,,0,0,0,,Misheard it...
-Dialogue: 10,0:17:59.09,0:18:00.16,Default,,0,0,0,,What are you doing?
-Dialogue: 10,0:18:00.40,0:18:03.99,Default,,0,0,0,,We were just talking about where to go for our graduation trip!
-Dialogue: 10,0:18:04.44,0:18:07.58,Default,,0,0,0,,The Federal Republic of Germany has a city called Lünen!{Lünen sounds like ryu-nen, which is "repeat a year"}
-Dialogue: 10,0:18:04.44,0:18:07.58,Default,,0,0,0,,{\an8\fnTahoma\fs54}Lünen sounds like ryuunen, which is "repeat a year"
-Dialogue: 10,0:18:07.58,0:18:08.09,Default,,0,0,0,,What?!
+Dialogue: 10,0:15:38.15,0:15:38.81,Default,,0,0,0,,Sí.
+Dialogue: 10,0:15:39.36,0:15:41.77,Default,,0,0,0,,¿Chicas, van a ir a Hawái?
+Dialogue: 10,0:15:41.77,0:15:42.40,Default,,0,0,0,,¡Sí!
+Dialogue: 10,0:15:42.40,0:15:44.12,Default,,0,0,0,,Para nuestro viaje de graduación.
+Dialogue: 10,0:15:44.12,0:15:45.36,Default,,0,0,0,,¿Y el club de música ligera?
+Dialogue: 10,0:15:45.36,0:15:46.62,Default,,0,0,0,,¿Irán a algún lado?
+Dialogue: 10,0:15:48.73,0:15:49.72,Default,,0,0,0,,¡Ricchan!
+Dialogue: 10,0:15:49.72,0:15:50.81,Default,,0,0,0,,¿Qué hubo?
+Dialogue: 10,0:15:50.81,0:15:51.74,Default,,0,0,0,,{\an8}Oigan, sobre las guías,
+Dialogue: 10,0:15:52.10,0:15:54.88,Default,,0,0,0,,El club de vólibol se irá de viaje de graduación.
+Dialogue: 10,0:15:52.10,0:15:54.88,Default,,0,0,0,,{\an8}cada quién debería llevar una, ¿no creen?
+Dialogue: 10,0:15:54.88,0:15:55.97,Default,,0,0,0,,¿Oh?
+Dialogue: 10,0:15:55.97,0:15:57.64,Default,,0,0,0,,¡Nosotras también hay que ir!
+Dialogue: 10,0:15:58.08,0:15:59.58,Default,,0,0,0,,¿Cuándo se van?
+Dialogue: 10,0:16:00.00,0:16:02.00,Default,,0,0,0,,Una semana antes de la graduación.
+Dialogue: 10,0:16:02.00,0:16:03.46,Default,,0,0,0,,Así sale más barato.
+Dialogue: 10,0:16:03.92,0:16:05.33,Default,,0,0,0,,¿Oíste, Ricchan?
+Dialogue: 10,0:16:05.33,0:16:07.52,Default,,0,0,0,,¿Será por ser antes de vacaciones de primavera?
+Dialogue: 10,0:16:07.52,0:16:09.38,Default,,0,0,0,,¡Tenemos que hacer lo mismo!
+Dialogue: 10,0:16:11.26,0:16:12.41,Default,,0,0,0,,¡Ni hablar!
+Dialogue: 10,0:16:12.41,0:16:13.50,Default,,0,0,0,,Ellas son ellas.
+Dialogue: 10,0:16:13.50,0:16:14.50,Default,,0,0,0,,Nosotras somos nosotras.
+Dialogue: 10,0:16:14.50,0:16:16.23,Default,,0,0,0,,¿¡Eh!?
+Dialogue: 10,0:16:14.50,0:16:16.23,Default,,0,0,0,,{\an8}¿¡Eh!?
+Dialogue: 10,0:16:17.11,0:16:21.48,Default,,0,0,0,,Además, tenemos que pensar sobre qué vamos a hacer para Azusa.
+Dialogue: 10,0:16:21.48,0:16:22.56,Default,,0,0,0,,Todas, ¿tienen un momento?
+Dialogue: 10,0:16:23.12,0:16:27.31,Default,,0,0,0,,Me gustaría que entre todas le regalemos algo a Sawako-sensei el día de la graduación.
+Dialogue: 10,0:16:27.70,0:16:28.96,Default,,0,0,0,,¿Qué creen que sería bueno?
+Dialogue: 10,0:16:28.96,0:16:30.88,Default,,0,0,0,,Ah, y manténgamoslo en secreto, ¿de acuerdo?
+Dialogue: 10,0:16:30.88,0:16:32.14,Default,,0,0,0,,¿Qué podría ser?
+Dialogue: 10,0:16:32.14,0:16:33.70,Default,,0,0,0,,¡Hay que sacarle las lágrimas!
+Dialogue: 10,0:16:34.21,0:16:35.54,Default,,0,0,0,,¡Podríamos cantarle una canción!
+Dialogue: 10,0:16:37.72,0:16:40.12,Default,,0,0,0,,¿Qué le gusta a Sawako-sensei?
+Dialogue: 10,0:16:40.12,0:16:41.53,Default,,0,0,0,,No lo sé.
+Dialogue: 10,0:16:41.53,0:16:42.70,Default,,0,0,0,,Dicho eso,
+Dialogue: 10,0:16:43.21,0:16:45.75,Default,,0,0,0,,¡creo que es buena idea irnos de viaje de graduación!
+Dialogue: 10,0:16:46.58,0:16:47.90,Default,,0,0,0,,Ya empezó...
+Dialogue: 10,0:16:47.90,0:16:51.55,Default,,0,0,0,,¡Ahora que lo recuerdo, todas fuimos a sacar nuestros pasaportes!
+Dialogue: 10,0:16:51.84,0:16:55.12,Default,,0,0,0,,¿No teníamos que pensar sobre qué le vamos a regalar a Azusa?
+Dialogue: 10,0:16:56.17,0:16:58.71,Default,,0,0,0,,Sí, ya habrá tiempo para eso...
+Dialogue: 10,0:16:58.71,0:16:59.68,Default,,0,0,0,,¡No!
+Dialogue: 10,0:17:00.31,0:17:03.52,Default,,0,0,0,,Siempre dejas todo para el último minuto.
+Dialogue: 10,0:17:03.86,0:17:05.08,Default,,0,0,0,,¡Ya se nos ocurrirá algo!
+Dialogue: 10,0:17:05.08,0:17:06.10,Default,,0,0,0,,¡Diviértete un poco!
+Dialogue: 10,0:17:06.48,0:17:09.15,Default,,0,0,0,,Ah, yo le saqué la sopa a Ui.
+Dialogue: 10,0:17:09.76,0:17:11.48,Default,,0,0,0,,Habla ahora o calla para siempre.
+Dialogue: 10,0:17:11.48,0:17:12.48,Default,,0,0,0,,¡Okey!
+Dialogue: 10,0:17:12.48,0:17:13.74,Default,,0,0,0,,Ui dijo...
+Dialogue: 10,0:17:14.14,0:17:15.09,Default,,0,0,0,,¡Alto ahí!
+Dialogue: 10,0:17:15.09,0:17:15.74,Default,,0,0,0,,¿Qué es eso?
+Dialogue: 10,0:17:16.05,0:17:18.06,Default,,0,0,0,,¡Chōjugiga!
+Dialogue: 10,0:17:16.05,0:17:18.06,notes,,0,0,0,,{\3c&H000000&}N/T: Antiguas caricaturas satíricas de animales antropomorfos
+Dialogue: 10,0:17:18.06,0:17:20.09,Default,,0,0,0,,Saben, el otro día los vi en el libro de texto{\fscx200}-
+Dialogue: 10,0:17:20.09,0:17:21.79,Default,,0,0,0,,¿Entonces, qué dijo Ui?
+Dialogue: 10,0:17:21.79,0:17:22.72,Default,,0,0,0,,¡Ah!
+Dialogue: 10,0:17:22.72,0:17:24.04,Default,,0,0,0,,Ui dijo...
+Dialogue: 10,0:17:24.04,0:17:27.14,Default,,0,0,0,,que podríamos quedarnos un año más en la prepa...
+Dialogue: 10,0:17:27.14,0:17:30.46,Default,,0,0,0,,¡Para graduarnos con Azu-nyan!
+Dialogue: 10,0:17:31.02,0:17:33.26,Default,,0,0,0,,¿Quieres que el regalo sea que repitamos el año?
+Dialogue: 10,0:17:33.66,0:17:34.44,Default,,0,0,0,,¡Sí!
+Dialogue: 10,0:17:35.14,0:17:35.84,Default,,0,0,0,,¡Repitamos el año!
+Dialogue: 10,0:17:36.10,0:17:36.34,Default,,0,0,0,,¿Eh?
+Dialogue: 10,0:17:39.69,0:17:40.72,Default,,0,0,0,,¿¡Qué está pasando!?
+Dialogue: 10,0:17:41.27,0:17:41.85,Default,,0,0,0,,Nada...
+Dialogue: 10,0:17:42.20,0:17:43.85,Default,,0,0,0,,Se ven claramente agitadas.
+Dialogue: 10,0:17:43.85,0:17:44.85,Default,,0,0,0,,¿Tú crees?
+Dialogue: 10,0:17:45.19,0:17:46.24,Default,,0,0,0,,Además...
+Dialogue: 10,0:17:46.24,0:17:47.77,Default,,0,0,0,,¿acabas de decir que repetirán el año?
+Dialogue: 10,0:17:47.77,0:17:50.48,Default,,0,0,0,,Somos un saco de misterios...
+Dialogue: 10,0:17:50.48,0:17:52.36,Default,,0,0,0,,¿Desde dónde escuchaste, Azusa-chan?
+Dialogue: 10,0:17:52.74,0:17:54.26,Default,,0,0,0,,Pues, no estaba escuchando a propósito...
+Dialogue: 10,0:17:54.26,0:17:54.96,Default,,0,0,0,,Solo estaban hablando muy alto.
+Dialogue: 10,0:17:54.96,0:17:56.02,Default,,0,0,0,,Todo fue tu imaginación...
+Dialogue: 10,0:17:56.02,0:17:56.72,Default,,0,0,0,,Quizás...
+Dialogue: 10,0:17:56.72,0:17:57.59,Default,,0,0,0,,Tu imaginación...
+Dialogue: 10,0:17:57.59,0:17:59.09,Default,,0,0,0,,Tu imaginación...
+Dialogue: 10,0:17:59.09,0:18:00.16,Default,,0,0,0,,¿Qué haces?
+Dialogue: 10,0:18:00.40,0:18:03.99,Default,,0,0,0,,Verás, estábamos hablando sobre a dónde ir para nuestro viaje de graduación.
+Dialogue: 10,0:18:04.44,0:18:07.58,Default,,0,0,0,,¡Queremos que sea un lugar tan lindo como para repetir el viaje el próximo año!
+Dialogue: 10,0:18:04.44,0:18:07.58,notes,,0,0,0,,{jsjsjs creo que no había otra solución más que nukear el chiste, TODO a ver si se me ocurre algo mejor}
+Dialogue: 10,0:18:07.58,0:18:08.09,Default,,0,0,0,,¿¡Qué!?
 Dialogue: 10,0:18:08.09,0:18:09.80,Default,,0,0,0,,What an unfortunate name...
 Dialogue: 10,0:18:09.80,0:18:10.75,Default,,0,0,0,,We shouldn't go there!
 Dialogue: 10,0:18:11.25,0:18:13.69,Default,,0,0,0,,Oh, a graduation trip?
