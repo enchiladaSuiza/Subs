@@ -1120,82 +1120,81 @@ Dialogue: 10,0:17:56.72,0:17:57.59,Default,,0,0,0,,Tu imaginación...
 Dialogue: 10,0:17:57.59,0:17:59.09,Default,,0,0,0,,Tu imaginación...
 Dialogue: 10,0:17:59.09,0:18:00.16,Default,,0,0,0,,¿Qué haces?
 Dialogue: 10,0:18:00.40,0:18:03.99,Default,,0,0,0,,Verás, estábamos hablando sobre a dónde ir para nuestro viaje de graduación.
-Dialogue: 10,0:18:04.44,0:18:07.58,Default,,0,0,0,,¡Queremos que sea un lugar tan lindo como para repetir el viaje el próximo año!
-Dialogue: 10,0:18:04.44,0:18:07.58,notes,,0,0,0,,{jsjsjs creo que no había otra solución más que nukear el chiste, TODO a ver si se me ocurre algo mejor}
+Dialogue: 10,0:18:04.44,0:18:07.58,Default,,0,0,0,,¡Hay una ciudad en Alemania que se llama Lünen!
+Dialogue: 10,0:18:04.44,0:18:07.58,notes,,0,0,0,,{\3c&H000000&}N/T: En japonés, Lünen suena igual a "repetir año".
 Dialogue: 10,0:18:07.58,0:18:08.09,Default,,0,0,0,,¿¡Qué!?
-Dialogue: 10,0:18:08.09,0:18:09.80,Default,,0,0,0,,What an unfortunate name...
-Dialogue: 10,0:18:09.80,0:18:10.75,Default,,0,0,0,,We shouldn't go there!
-Dialogue: 10,0:18:11.25,0:18:13.69,Default,,0,0,0,,Oh, a graduation trip?
-Dialogue: 10,0:18:20.72,0:18:21.48,Default,,0,0,0,,Dubai!
-Dialogue: 10,0:18:22.65,0:18:25.04,Default,,0,0,0,,Didn't you want to go to Hawaii?
-Dialogue: 10,0:18:25.04,0:18:25.97,Default,,0,0,0,,Dubah!
-Dialogue: 10,0:18:26.33,0:18:27.27,Default,,0,0,0,,Europe!
-Dialogue: 10,0:18:27.94,0:18:29.17,Default,,0,0,0,,Hot springs!
-Dialogue: 10,0:18:29.17,0:18:30.48,Default,,0,0,0,,I want to play ping pong!
-Dialogue: 10,0:18:31.11,0:18:32.17,Default,,0,0,0,,What about you, Mio-chan?
-Dialogue: 10,0:18:32.61,0:18:33.52,Default,,0,0,0,,Me?
-Dialogue: 10,0:18:36.02,0:18:37.38,Default,,0,0,0,,London.
-Dialogue: 10,0:18:37.82,0:18:40.38,Default,,0,0,0,,A lot of musicians are from London,
-Dialogue: 10,0:18:40.38,0:18:41.95,Default,,0,0,0,,and it's rich in musical history.
-Dialogue: 10,0:18:41.95,0:18:43.72,Default,,0,0,0,,You're all over the globe.
-Dialogue: 10,0:18:43.72,0:18:45.22,Default,,0,0,0,,What about you?
-Dialogue: 10,0:18:45.22,0:18:47.82,Default,,0,0,0,,I'm not graduating yet,
-Dialogue: 10,0:18:47.82,0:18:49.18,Default,,0,0,0,,so I don't have a preference.
-Dialogue: 10,0:18:53.91,0:18:56.92,Default,,0,0,0,,When did we even decide to go?
-Dialogue: 10,0:18:57.27,0:18:59.01,Default,,0,0,0,,It just kinda happened.
-Dialogue: 10,0:18:59.42,0:19:00.53,Default,,0,0,0,,I'm sorry...
-Dialogue: 10,0:19:00.53,0:19:01.56,Default,,0,0,0,,I'm sorry...
-Dialogue: 10,0:19:01.56,0:19:03.05,Default,,0,0,0,,Don't you want to go, Mio-chan?
-Dialogue: 10,0:19:03.54,0:19:05.70,Default,,0,0,0,,Of course I do, but...
-Dialogue: 10,0:19:06.20,0:19:07.25,Default,,0,0,0,,Well,
-Dialogue: 10,0:19:07.25,0:19:09.73,Default,,0,0,0,,who {\i1}doesn't{\i0} want to go on a graduation trip?
-Dialogue: 10,0:19:10.41,0:19:11.78,Default,,0,0,0,,Silence...
-Dialogue: 10,0:19:11.78,0:19:13.10,Default,,0,0,0,,Ton-chan.{or some finishing percussion line; badum-tss seems kinda too humorous for this...}{bope, says ton-chan}
-Dialogue: 10,0:19:13.10,0:19:14.13,Default,,0,0,0,,It's decided!
-Dialogue: 10,0:19:14.13,0:19:15.81,Default,,0,0,0,,What a simple way to decide things.
-Dialogue: 10,0:19:15.81,0:19:17.03,Default,,0,0,0,,I know!
-Dialogue: 10,0:19:17.03,0:19:19.14,Default,,0,0,0,,Why don't we draw lotteries to decide where to go?
-Dialogue: 10,0:19:19.14,0:19:22.72,Default,,0,0,0,,I'm pretty good at those things!
-Dialogue: 10,0:19:22.72,0:19:24.32,Default,,0,0,0,,What exactly does that mean?
-Dialogue: 10,0:19:25.72,0:19:26.83,Default,,0,0,0,,Done!
-Dialogue: 10,0:19:27.65,0:19:30.12,Default,,0,0,0,,Tainaka Ritsu-san, our leader!
-Dialogue: 10,0:19:30.12,0:19:30.85,Default,,0,0,0,,Go ahead!
-Dialogue: 10,0:19:30.85,0:19:32.28,Default,,0,0,0,,Me?!
-Dialogue: 10,0:19:32.82,0:19:33.93,Default,,0,0,0,,Hmm...
-Dialogue: 10,0:19:33.93,0:19:34.46,Default,,0,0,0,,This one!
-Dialogue: 10,0:19:34.46,0:19:35.46,Default,,0,0,0,,Okay.
-Dialogue: 10,0:19:35.46,0:19:38.06,Default,,0,0,0,,I wonder where it'll lead?
-Dialogue: 10,0:19:38.06,0:19:39.09,Default,,0,0,0,,I see...
-Dialogue: 10,0:19:53.09,0:19:54.10,Default,,0,0,0,,It's been decided!
-Dialogue: 10,0:19:54.81,0:19:55.94,Default,,0,0,0,,Europe!
-Dialogue: 10,0:19:57.92,0:19:59.76,Default,,0,0,0,,You were right, Yui-chan!
-Dialogue: 10,0:20:00.46,0:20:03.08,Default,,0,0,0,,Where exactly in Europe are we going?
-Dialogue: 10,0:20:03.08,0:20:04.50,Default,,0,0,0,,Ask Yui.
+Dialogue: 10,0:18:08.09,0:18:09.80,Default,,0,0,0,,Qué ciudad de tan mal augurio...
+Dialogue: 10,0:18:09.80,0:18:10.75,Default,,0,0,0,,¡Prohibido ir ahí!
+Dialogue: 10,0:18:11.25,0:18:13.69,Default,,0,0,0,,Ah, ¿irán de viaje de graduación?
+Dialogue: 10,0:18:20.72,0:18:21.48,Default,,0,0,0,,¡Dubái!
+Dialogue: 10,0:18:22.65,0:18:25.04,Default,,0,0,0,,¿No querías ir a Hawái?
+Dialogue: 10,0:18:25.04,0:18:25.97,Default,,0,0,0,,¡Dubái!
+Dialogue: 10,0:18:26.33,0:18:27.27,Default,,0,0,0,,¡Europa!
+Dialogue: 10,0:18:27.94,0:18:29.17,Default,,0,0,0,,¡Aguas termales!
+Dialogue: 10,0:18:29.17,0:18:30.48,Default,,0,0,0,,¡Quiero jugar ping-pong!
+Dialogue: 10,0:18:31.11,0:18:32.17,Default,,0,0,0,,¿Y tú, Mio-chan?
+Dialogue: 10,0:18:32.61,0:18:33.52,Default,,0,0,0,,¿Yo?
+Dialogue: 10,0:18:36.02,0:18:37.38,Default,,0,0,0,,Londres, supongo.
+Dialogue: 10,0:18:37.82,0:18:40.38,Default,,0,0,0,,Muchos músicos famosos son de ahí.
+Dialogue: 10,0:18:40.38,0:18:41.95,Default,,0,0,0,,y es un lugar emblemático para la música.
+Dialogue: 10,0:18:41.95,0:18:43.72,Default,,0,0,0,,Cada quien quiere ir a un lugar distinto.
+Dialogue: 10,0:18:43.72,0:18:45.22,Default,,0,0,0,,¿Azu-nyan, tú qué dices?
+Dialogue: 10,0:18:45.22,0:18:47.82,Default,,0,0,0,,Yo todavía no me voy a graduar.
+Dialogue: 10,0:18:47.82,0:18:49.18,Default,,0,0,0,,Ustedes vayan a donde quieran.
+Dialogue: 10,0:18:53.91,0:18:56.92,Default,,0,0,0,,¿Oigan, en qué momento decidimos ir de viaje?
+Dialogue: 10,0:18:57.27,0:18:59.01,Default,,0,0,0,,La corriente nos llevó a eso.
+Dialogue: 10,0:18:59.42,0:19:00.53,Default,,0,0,0,,Lo siento...
+Dialogue: 10,0:19:00.53,0:19:01.56,Default,,0,0,0,,Lo siento...
+Dialogue: 10,0:19:01.56,0:19:03.05,Default,,0,0,0,,¿Mio-chan, no quieres ir?
+Dialogue: 10,0:19:03.54,0:19:05.70,Default,,0,0,0,,Sí quiero, pero...
+Dialogue: 10,0:19:06.20,0:19:07.25,Default,,0,0,0,,Entonces...
+Dialogue: 10,0:19:07.25,0:19:09.73,Default,,0,0,0,,Levante la mano quien no quiera ir de viaje de graduación.
+Dialogue: 10,0:19:10.41,0:19:11.78,Default,,0,0,0,,Silencio...
+Dialogue: 10,0:19:11.78,0:19:13.10,Default,,0,0,0,,Ton-chan.
+Dialogue: 10,0:19:13.10,0:19:14.13,Default,,0,0,0,,¡Está decidido!
+Dialogue: 10,0:19:14.13,0:19:15.81,Default,,0,0,0,,Así de fácil fue.
+Dialogue: 10,0:19:15.81,0:19:17.03,Default,,0,0,0,,¡Oigan!
+Dialogue: 10,0:19:17.03,0:19:19.14,Default,,0,0,0,,¡Dejemos nuestro destino a la suerte!
+Dialogue: 10,0:19:19.14,0:19:22.72,Default,,0,0,0,,¡Aunque no lo parezca, soy buena para estas cosas!
+Dialogue: 10,0:19:22.72,0:19:24.32,Default,,0,0,0,,¿Para {\i1}qué{\i0} cosas?
+Dialogue: 10,0:19:25.72,0:19:26.83,Default,,0,0,0,,¡Listo!
+Dialogue: 10,0:19:27.65,0:19:30.12,Default,,0,0,0,,Entonces, líder Tainaka Ritsu-san.
+Dialogue: 10,0:19:30.12,0:19:30.85,Default,,0,0,0,,¡Adelante!
+Dialogue: 10,0:19:30.85,0:19:32.28,Default,,0,0,0,,¿Eh? ¿Yo?
+Dialogue: 10,0:19:32.82,0:19:33.93,Default,,0,0,0,,Bueno...
+Dialogue: 10,0:19:33.93,0:19:34.46,Default,,0,0,0,,¡Esta!
+Dialogue: 10,0:19:34.46,0:19:35.46,Default,,0,0,0,,Okey.
+Dialogue: 10,0:19:35.46,0:19:38.06,Default,,0,0,0,,¿A dónde nos llevará?
+Dialogue: 10,0:19:53.09,0:19:54.10,Default,,0,0,0,,¡Está decidido!
+Dialogue: 10,0:19:54.81,0:19:55.94,Default,,0,0,0,,¡Europa!
+Dialogue: 10,0:19:57.92,0:19:59.76,Default,,0,0,0,,¡Yui-chan, felicidades!
+Dialogue: 10,0:20:00.46,0:20:03.08,Default,,0,0,0,,¿A qué lugar de Europa exactamente?
+Dialogue: 10,0:20:03.08,0:20:04.50,Default,,0,0,0,,Pregúntale a Yui.
 Dialogue: 10,0:20:04.50,0:20:05.16,Default,,0,0,0,,Yui-senpai.
-Dialogue: 10,0:20:05.72,0:20:06.20,Default,,0,0,0,,Yeah?
-Dialogue: 10,0:20:06.20,0:20:08.95,Default,,0,0,0,,Can I have a look at that paper?
-Dialogue: 10,0:20:09.33,0:20:09.82,Default,,0,0,0,,Wha{\fscx200}-
-Dialogue: 10,0:20:10.21,0:20:11.29,Default,,0,0,0,,Wh-Why?
-Dialogue: 10,0:20:11.29,0:20:12.91,Default,,0,0,0,,I'm just... curious.
-Dialogue: 10,0:20:13.32,0:20:14.71,Default,,0,0,0,,Uh...
-Dialogue: 10,0:20:18.06,0:20:18.67,Default,,0,0,0,,She's running away!
-Dialogue: 10,0:20:24.29,0:20:25.39,Default,,0,0,0,,She fell!
-Dialogue: 10,0:20:25.90,0:20:26.44,Default,,0,0,0,,Yui!
-Dialogue: 10,0:20:26.44,0:20:27.18,Default,,0,0,0,,Yui-chan?
-Dialogue: 10,0:20:27.94,0:20:28.69,Default,,0,0,0,,Yui!
-Dialogue: 10,0:20:32.37,0:20:33.91,Default,,0,0,0,,Yui!
+Dialogue: 10,0:20:05.72,0:20:06.20,Default,,0,0,0,,¿Sí?
+Dialogue: 10,0:20:06.20,0:20:08.95,Default,,0,0,0,,¿Podrías mostrarme ese papel?
+Dialogue: 10,0:20:09.33,0:20:09.82,Default,,0,0,0,,¡Eh!
+Dialogue: 10,0:20:10.21,0:20:11.29,Default,,0,0,0,,¿P-Para qué?
+Dialogue: 10,0:20:11.29,0:20:12.91,Default,,0,0,0,,Pues... para verlo.
+Dialogue: 10,0:20:13.32,0:20:14.71,Default,,0,0,0,,Eh...
+Dialogue: 10,0:20:18.06,0:20:18.67,Default,,0,0,0,,¡Se escapa!
+Dialogue: 10,0:20:24.29,0:20:25.39,Default,,0,0,0,,¡Tropezó!
+Dialogue: 10,0:20:25.90,0:20:26.44,Default,,0,0,0,,¡Yui!
+Dialogue: 10,0:20:26.44,0:20:27.18,Default,,0,0,0,,¡Yui-chan!
+Dialogue: 10,0:20:27.94,0:20:28.69,Default,,0,0,0,,¡Yui!
+Dialogue: 10,0:20:32.37,0:20:33.91,Default,,0,0,0,,¡Yui!
 Dialogue: 10,0:20:35.62,0:20:37.13,Default,,0,0,0,,Ric...chan...
-Dialogue: 10,0:20:37.70,0:20:38.44,Default,,0,0,0,,Yui!
-Dialogue: 10,0:20:38.90,0:20:41.67,Default,,0,0,0,,I... finally did it...
-Dialogue: 10,0:20:41.67,0:20:43.82,Default,,0,0,0,,This hand...
-Dialogue: 10,0:20:44.39,0:20:45.53,Default,,0,0,0,,You did it!
-Dialogue: 10,0:20:45.53,0:20:46.58,Default,,0,0,0,,You finally did it, Yui!
+Dialogue: 10,0:20:37.70,0:20:38.44,Default,,0,0,0,,¡Yui!
+Dialogue: 10,0:20:38.90,0:20:41.67,Default,,0,0,0,,Al fin... lo conseguí...
+Dialogue: 10,0:20:41.67,0:20:43.82,Default,,0,0,0,,Pude hacer esta seña...
+Dialogue: 10,0:20:44.39,0:20:45.53,Default,,0,0,0,,Lo hiciste...
+Dialogue: 10,0:20:45.53,0:20:46.58,Default,,0,0,0,,¡Por fin lo lograste, Yui!
 Dialogue: 10,0:20:46.58,0:20:47.24,Default,,0,0,0,,Ricchan...
-Dialogue: 10,0:20:49.88,0:20:51.16,Default,,0,0,0,,I knew it.
-Dialogue: 10,0:20:51.78,0:20:52.79,Default,,0,0,0,,She cheated.
-Dialogue: 10,0:20:52.79,0:20:53.50,Default,,0,0,0,,What?!
-Dialogue: 10,0:20:54.15,0:20:54.96,Default,,0,0,0,,Oh no!
-Dialogue: 10,0:20:55.35,0:20:58.22,Default,,0,0,0,,You're too obvious.
+Dialogue: 10,0:20:49.88,0:20:51.16,Default,,0,0,0,,Ah, lo sabía.
+Dialogue: 10,0:20:51.78,0:20:52.79,Default,,0,0,0,,El juego estaba arreglado.
+Dialogue: 10,0:20:52.79,0:20:53.50,Default,,0,0,0,,¿¡Qué!?
+Dialogue: 10,0:20:54.15,0:20:54.96,Default,,0,0,0,,¡Me descubrió!
+Dialogue: 10,0:20:55.35,0:20:58.22,Default,,0,0,0,,Ya conozco tus modos, senpai.
 Dialogue: 10,0:20:58.22,0:20:59.96,Default,,0,0,0,,Why would you cheat?
 Dialogue: 10,0:20:59.96,0:21:02.31,Default,,0,0,0,,That's impressive, Yui-chan!
 Dialogue: 10,0:21:03.68,0:21:04.59,Default,,0,0,0,,She's not praising you.
